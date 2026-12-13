@@ -1,8 +1,8 @@
-[**European Parliament MCP Server API v1.4.74**](README.md)
+[**European Parliament MCP Server API v1.4.75**](README.md)
 
 ***
 
-# European Parliament MCP Server API v1.4.74
+# European Parliament MCP Server API v1.4.75
 
 ## Documents
 
