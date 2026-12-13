@@ -61,10 +61,10 @@ export const SearchDocumentsSchema = z.object({
     .describe('Pagination offset')
 }).refine(
   data => data.docId !== undefined || data.keyword !== undefined,
-  { message: 'Either docId or keyword must be provided' }
+  { error: 'Either docId or keyword must be provided' }
 ).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -78,8 +78,8 @@ export const LegislativeDocumentSchema = z.object({
   authors: z.array(z.string()),
   committee: z.string().optional(),
   status: z.enum(['DRAFT', 'SUBMITTED', 'IN_COMMITTEE', 'PLENARY', 'ADOPTED', 'REJECTED']),
-  pdfUrl: z.url({ message: 'Invalid PDF URL format' }).optional(),
-  xmlUrl: z.url({ message: 'Invalid XML URL format' }).optional(),
+  pdfUrl: z.url({ error: 'Invalid PDF URL format' }).optional(),
+  xmlUrl: z.url({ error: 'Invalid XML URL format' }).optional(),
   summary: z.string().optional()
 });
 

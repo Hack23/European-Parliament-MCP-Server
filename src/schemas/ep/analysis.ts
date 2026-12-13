@@ -20,7 +20,7 @@ export const AnalyzeVotingPatternsSchema = z.object({
     .describe('Compare with political group average')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -48,7 +48,7 @@ export const GenerateReportSchema = z.object({
   dateTo: DateStringSchema.optional()
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -64,7 +64,7 @@ export const AssessMepInfluenceSchema = z.object({
     .describe('Include detailed breakdown per dimension')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -85,7 +85,7 @@ export const AnalyzeCoalitionDynamicsSchema = z.object({
     .describe('Threshold for coalition allianceSignal detection (0-1). NOTE: applied to coalitionPairs[].sizeSimilarityScore (a group-size ratio proxy) until vote-level cohesion data becomes available; the parameter name is preserved for backward compatibility.')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -109,10 +109,10 @@ export const DetectVotingAnomaliesSchema = z.object({
     .describe('Anomaly sensitivity (lower = more anomalies detected)')
 }).refine(
   data => !(data.mepId !== undefined && data.groupId !== undefined),
-  { message: 'Cannot specify both mepId and groupId — use one or neither' }
+  { error: 'Cannot specify both mepId and groupId — use one or neither' }
 ).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -135,7 +135,7 @@ export const ComparePoliticalGroupsSchema = z.object({
     .describe('Comparison dimensions (omit for all)')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -152,7 +152,7 @@ export const AnalyzeLegislativeEffectivenessSchema = z.object({
   dateTo: DateStringSchema.optional()
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -177,7 +177,7 @@ export const MonitorLegislativePipelineSchema = z.object({
     .describe('Maximum results to return')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**

@@ -42,13 +42,13 @@ function isMonday(str: string): boolean {
 export const GetLatestVotesSchema = z.object({
   date: z.string()
     .regex(/^\d{4}-\d{2}-\d{2}$/, 'Date must be in YYYY-MM-DD format')
-    .refine(isValidCalendarDate, { message: 'date must be a valid calendar date' })
+    .refine(isValidCalendarDate, { error: 'date must be a valid calendar date' })
     .optional()
     .describe('Specific date to fetch votes for (YYYY-MM-DD). Mutually exclusive with weekStart. If omitted, fetches the requested or most recent plenary week.'),
   weekStart: z.string()
     .regex(/^\d{4}-\d{2}-\d{2}$/, 'Date must be in YYYY-MM-DD format')
-    .refine(isValidCalendarDate, { message: 'weekStart must be a valid calendar date' })
-    .refine(isMonday, { message: 'weekStart must be a Monday (the start of the plenary week)' })
+    .refine(isValidCalendarDate, { error: 'weekStart must be a valid calendar date' })
+    .refine(isMonday, { error: 'weekStart must be a Monday (the start of the plenary week)' })
     .optional()
     .describe('Monday of a specific plenary week (YYYY-MM-DD). Mutually exclusive with date. Fetches Mon-Thu of that week.'),
   term: z.number()
@@ -75,7 +75,7 @@ export const GetLatestVotesSchema = z.object({
 }).strict().refine(
   (data) => data.date === undefined || data.weekStart === undefined,
   {
-    message: 'date and weekStart are mutually exclusive; provide only one, or omit both for the most recent plenary week',
+    error: 'date and weekStart are mutually exclusive; provide only one, or omit both for the most recent plenary week',
     path: ['weekStart'],
   }
 );

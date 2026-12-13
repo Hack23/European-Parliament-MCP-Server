@@ -100,7 +100,7 @@ export const GetAllGeneratedStatsSchema = z
     (data) =>
       data.yearFrom === undefined || data.yearTo === undefined || data.yearFrom <= data.yearTo,
     {
-      message: 'yearFrom must be less than or equal to yearTo',
+      error: 'yearFrom must be less than or equal to yearTo',
       path: ['yearFrom'],
     }
   );

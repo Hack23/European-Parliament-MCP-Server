@@ -47,7 +47,7 @@ export const GetParliamentaryQuestionsSchema = z.object({
     .describe('Pagination offset')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
