@@ -42,7 +42,7 @@ export const GetPlenarySessionsSchema = z.object({
     .describe('Pagination offset')
 }).refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**
@@ -90,7 +90,7 @@ export const GetVotingRecordsSchema = z.object({
     .describe('Pagination offset')
 }).strict().refine(
   refineDateRange,
-  { message: DATE_RANGE_ERROR }
+  { error: DATE_RANGE_ERROR }
 );
 
 /**

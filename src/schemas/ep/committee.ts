@@ -31,7 +31,7 @@ export const GetCommitteeInfoSchema = z.object({
     .describe('When true, bypasses weekly cache and fetches directly from live EP API'),
 }).refine(
   data => data.showCurrent === true || data.id !== undefined || data.abbreviation !== undefined,
-  { message: 'Either showCurrent=true, id, or abbreviation is required' }
+  { error: 'Either showCurrent=true, id, or abbreviation is required' }
 );
 
 /**
