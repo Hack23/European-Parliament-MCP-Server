@@ -1493,10 +1493,10 @@ export class CommitteeClient extends BaseEPClient {
     const orgMarker = '/org/';
     const markerIndex = trimmed.lastIndexOf(orgMarker);
     <span class="missing-if-branch" title="if path not taken" >I</span>if (markerIndex &gt;= 0) <span class="cstat-no" title="statement not covered" >return trimmed.substring(markerIndex + orgMarker.length);</span>
-    return trimmed.startsWith('org/') ? <span class="branch-0 cbranch-no" title="branch not covered" >trimmed.substring(4) : t</span>rimmed;
+    return trimmed.startsWith('org/') ? <span class="branch-0 cbranch-no" title="branch not covered" >trimmed.substring(4) </span>: trimmed;
   }
 &nbsp;
-<span class="fstat-no" title="function not covered" >  private i</span>sRecord(value: unknown): value is Record&lt;string, unknown&gt; {
+<span class="fstat-no" title="function not covered" >  pr</span>ivate isRecord(value: unknown): value is Record&lt;string, unknown&gt; {
 <span class="cstat-no" title="statement not covered" >    return typeof value === 'object' &amp;&amp; value !== null;</span>
   }
 &nbsp;
@@ -1550,7 +1550,7 @@ export class CommitteeClient extends BaseEPClient {
       .<span class="fstat-no" title="function not covered" >then((m</span>embershipSummary) =&gt; <span class="cstat-no" title="statement not covered" >this.applyCommitteeMemberships(committee, membershipSummary))</span>;
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >loadCommitteeMemberships(</span>
+<span class="fstat-no" title="function not covered" >  private async l</span>oadCommitteeMemberships(
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
   ): Promise&lt;CommitteeMembershipSummary&gt; {
@@ -1607,7 +1607,7 @@ export class CommitteeClient extends BaseEPClient {
 <span class="cstat-no" title="statement not covered" >    return membershipSummary;</span>
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >collectMembershipsFromBatch(</span>
+<span class="fstat-no" title="function not covered" >  private async c</span>ollectMembershipsFromBatch(
     meps: unknown[],
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
@@ -1623,10 +1623,10 @@ export class CommitteeClient extends BaseEPClient {
     let chairId: string | undefined;
 &nbsp;
     const concurrency = <span class="cstat-no" title="statement not covered" >10;</span>
-<span class="cstat-no" title="statement not covered" >    for (let index = <span class="cstat-no" title="statement not covered" >0; i</span>ndex &lt; meps.length; index += concurrency) {</span>
+<span class="cstat-no" title="statement not covered" >    for (let index = <span class="cstat-no" title="statement not covered" >0;</span> index &lt; meps.length; index += concurrency) {</span>
       const batch = <span class="cstat-no" title="statement not covered" >meps.slice(index, index + concurrency);</span>
       const membershipSummaries = <span class="cstat-no" title="statement not covered" >await Promise.all(</span>
-        batch.map(<span class="fstat-no" title="function not covered" >async (m</span>ep) =&gt; {
+        batch.map(<span class="fstat-no" title="function not covered" >as</span>ync (mep) =&gt; {
 <span class="cstat-no" title="statement not covered" >          if (!this.isRecord(mep)) <span class="cstat-no" title="statement not covered" >return null;</span></span>
 <span class="cstat-no" title="statement not covered" >          return this.getMEPMembershipSummary(</span>
             mep,
@@ -1656,7 +1656,7 @@ export class CommitteeClient extends BaseEPClient {
       : { memberIds, viceChairIds, chairId, memberships };
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >getMEPMembershipSummary(</span>
+<span class="fstat-no" title="function not covered" >  private async g</span>etMEPMembershipSummary(
     mep: Record&lt;string, unknown&gt;,
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
@@ -1679,7 +1679,7 @@ export class CommitteeClient extends BaseEPClient {
 <span class="cstat-no" title="statement not covered" >    return this.resolveDetailMembershipSummary(mepId, organizationCandidates, abortSignal);</span>
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >resolveRosterMembershipSummary(</span>
+<span class="fstat-no" title="function not covered" >  private async r</span>esolveRosterMembershipSummary(
     mepId: string,
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
@@ -1695,7 +1695,7 @@ export class CommitteeClient extends BaseEPClient {
 <span class="cstat-no" title="statement not covered" >    return { mepId, member: false, chair: false, viceChair: false, memberships: [] };</span>
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >resolveDetailMembershipSummary(</span>
+<span class="fstat-no" title="function not covered" >  private async r</span>esolveDetailMembershipSummary(
     mepId: string,
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
@@ -1708,7 +1708,7 @@ export class CommitteeClient extends BaseEPClient {
 <span class="cstat-no" title="statement not covered" >    return { mepId, ...detailsMembershipSummary };</span>
   }
 &nbsp;
-  private async <span class="fstat-no" title="function not covered" >loadMEPMembershipSummaryFromDetails(</span>
+<span class="fstat-no" title="function not covered" >  private async l</span>oadMEPMembershipSummaryFromDetails(
     mepId: string,
     organizationCandidates: string[],
     abortSignal?: AbortSignal,
@@ -1879,7 +1879,7 @@ export class CommitteeClient extends BaseEPClient {
     const found = await this.searchCommitteeInList(searchTerm, abortSignal, includeMemberships);
     if (found !== null) return found;
 &nbsp;
-    throw new APIError(`Committee not found: ${searchTerm || <span class="branch-1 cbranch-no" title="branch not covered" >'unknown'}`, 4</span>04);
+    throw new APIError(`Committee not found: ${searchTerm || <span class="branch-1 cbranch-no" title="branch not covered" >'unknown'}</span>`, 404);
   }
 &nbsp;
   /**
@@ -1979,7 +1979,7 @@ export class CommitteeClient extends BaseEPClient {
    * Returns the list of all EP Corporate Bodies.
    * **EP API Endpoint:** `GET /corporate-bodies`
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodies(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodies(params: {
     limit?: number;
     offset?: number;
     abortSignal?: AbortSignal;
@@ -2004,7 +2004,7 @@ export class CommitteeClient extends BaseEPClient {
    * Returns a single EP Corporate Body by ID.
    * **EP API Endpoint:** `GET /corporate-bodies/{body-id}`
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodyById(</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodyById(
     bodyId: string,
     options: { abortSignal?: AbortSignal; includeMemberships?: boolean } = <span class="branch-0 cbranch-no" title="branch not covered" >{},</span>
   ): Promise&lt;Committee&gt; {
@@ -2026,7 +2026,7 @@ export class CommitteeClient extends BaseEPClient {
    * Fixed-window feed — no `timeframe` parameter per OpenAPI spec.
    * Extended timeout applied (120 s minimum).
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodiesFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodiesFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.get&lt;JSONLDResponse&gt;('corporate-bodies/feed', {</span>
       format: 'application/ld+json',
     }, DEFAULT_TIMEOUTS.EP_FEED_SLOW_REQUEST_MS, options.abortSignal);
@@ -2063,8 +2063,8 @@ export class CommitteeClient extends BaseEPClient {
             </div><!-- /wrapper -->
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
-                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at 2026-11-06T17:22:50.618Z
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-13T15:46:13.567Z
             </div>
         <script src="../../../prettify.js"></script>
         <script>

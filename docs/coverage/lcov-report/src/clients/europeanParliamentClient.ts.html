@@ -2740,7 +2740,7 @@ export class EuropeanParliamentClient {
     id: string,
     options: { abortSignal?: AbortSignal; live?: boolean } = {},
   ): Promise&lt;MEPDetails&gt; {
-    <span class="missing-if-branch" title="if path not taken" >I</span>if (this.useWeeklyCache &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >options.live !== true) {</span>
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (this.useWeeklyCache &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >options.live !== true)</span> {
       const cache = <span class="cstat-no" title="statement not covered" >await loadWeeklyMEPCache()</span>;
       const cached = <span class="cstat-no" title="statement not covered" >cache === null ? undefined : this.findCachedMEPDetails(cache, id);</span>
 <span class="cstat-no" title="statement not covered" >      if (cached !== undefined) <span class="cstat-no" title="statement not covered" >return cached;</span></span>
@@ -2835,7 +2835,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated MEPs via the feed endpoint.
    * **EP API Endpoint:** `GET /meps/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getMEPsFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getMEPsFeed(params: {
     timeframe?: string;
     startDate?: string;
     abortSignal?: AbortSignal;
@@ -2847,7 +2847,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated MEP declarations via the feed endpoint.
    * **EP API Endpoint:** `GET /meps-declarations/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getMEPDeclarationsFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getMEPDeclarationsFeed(params: {
     timeframe?: string;
     startDate?: string;
     workType?: string;
@@ -2966,7 +2966,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated events via the feed endpoint.
    * **EP API Endpoint:** `GET /events/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getEventsFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getEventsFeed(params: {
     timeframe?: string;
     startDate?: string;
     activityType?: string;
@@ -3068,7 +3068,7 @@ export class EuropeanParliamentClient {
     abortSignal?: AbortSignal;
     live?: boolean;
   } = {}): Promise&lt;PaginatedResponse&lt;Committee&gt;&gt; {
-    <span class="missing-if-branch" title="if path not taken" >I</span>if (this.useWeeklyCache &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >params.live !== true) {</span>
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (this.useWeeklyCache &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >params.live !== true)</span> {
       const [bodies, meps] = <span class="cstat-no" title="statement not covered" >await Promise.all([</span>
         loadWeeklyCorporateBodiesCache(),
         loadWeeklyMEPCache(),
@@ -3095,7 +3095,7 @@ export class EuropeanParliamentClient {
    * Returns the list of all EP Corporate Bodies.
    * **EP API Endpoint:** `GET /corporate-bodies`
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodies(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodies(params: {
     limit?: number;
     offset?: number;
     abortSignal?: AbortSignal;
@@ -3107,7 +3107,7 @@ export class EuropeanParliamentClient {
    * Returns a single EP Corporate Body by body ID.
    * **EP API Endpoint:** `GET /corporate-bodies/{body-id}`
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodyById(</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodyById(
     bodyId: string,
     options: { abortSignal?: AbortSignal; includeMemberships?: boolean } = <span class="branch-0 cbranch-no" title="branch not covered" >{},</span>
   ): Promise&lt;Committee&gt; {
@@ -3119,7 +3119,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /corporate-bodies/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getCorporateBodiesFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getCorporateBodiesFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.committeeClient.getCorporateBodiesFeed(options);</span>
   }
 &nbsp;
@@ -3257,7 +3257,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /documents/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getDocumentsFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getDocumentsFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.documentClient.getDocumentsFeed(options);</span>
   }
 &nbsp;
@@ -3266,7 +3266,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /plenary-documents/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getPlenaryDocumentsFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getPlenaryDocumentsFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.documentClient.getPlenaryDocumentsFeed(options);</span>
   }
 &nbsp;
@@ -3275,7 +3275,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /committee-documents/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getCommitteeDocumentsFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getCommitteeDocumentsFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.documentClient.getCommitteeDocumentsFeed(options);</span>
   }
 &nbsp;
@@ -3284,7 +3284,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /plenary-session-documents/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getPlenarySessionDocumentsFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getPlenarySessionDocumentsFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.documentClient.getPlenarySessionDocumentsFeed(options);</span>
   }
 &nbsp;
@@ -3292,7 +3292,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated external documents via the feed endpoint.
    * **EP API Endpoint:** `GET /external-documents/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getExternalDocumentsFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getExternalDocumentsFeed(params: {
     timeframe?: string;
     startDate?: string;
     workType?: string;
@@ -3361,7 +3361,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated procedures via the feed endpoint.
    * **EP API Endpoint:** `GET /procedures/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getProceduresFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getProceduresFeed(params: {
     timeframe?: string;
     startDate?: string;
     processType?: string;
@@ -3374,7 +3374,7 @@ export class EuropeanParliamentClient {
    * Retrieves recently updated adopted texts via the feed endpoint.
    * **EP API Endpoint:** `GET /adopted-texts/feed`
    */
-  async <span class="fstat-no" title="function not covered" >getAdoptedTextsFeed(p</span>arams: {
+<span class="fstat-no" title="function not covered" >  as</span>ync getAdoptedTextsFeed(params: {
     timeframe?: string;
     startDate?: string;
     workType?: string;
@@ -3390,7 +3390,7 @@ export class EuropeanParliamentClient {
    * @param processId - Procedure process ID
    * @param eventId - Event identifier within the procedure
    */
-  async <span class="fstat-no" title="function not covered" >getProcedureEventById(p</span>rocessId: string, eventId: string, options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;EPEvent&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getProcedureEventById(processId: string, eventId: string, options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;EPEvent&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.legislativeClient.getProcedureEventById(processId, eventId, options);</span>
   }
 &nbsp;
@@ -3433,7 +3433,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /parliamentary-questions/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getParliamentaryQuestionsFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getParliamentaryQuestionsFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.questionClient.getParliamentaryQuestionsFeed(options);</span>
   }
 &nbsp;
@@ -3465,7 +3465,7 @@ export class EuropeanParliamentClient {
    * **EP API Endpoint:** `GET /controlled-vocabularies/feed`
    * Fixed-window feed — no parameters per OpenAPI spec.
    */
-  async <span class="fstat-no" title="function not covered" >getControlledVocabulariesFeed(o</span>ptions: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
+<span class="fstat-no" title="function not covered" >  as</span>ync getControlledVocabulariesFeed(options: { abortSignal?: AbortSignal } = <span class="branch-0 cbranch-no" title="branch not covered" >{}): Promise&lt;JSONLDResponse&gt; {</span>
 <span class="cstat-no" title="statement not covered" >    return this.vocabularyClient.getControlledVocabulariesFeed(options);</span>
   }
 }
@@ -3505,7 +3505,7 @@ export const epClient = new EuropeanParliamentClient({
   })(),
   timeoutMs: ((): number =&gt; {
     const raw = process.env['EP_REQUEST_TIMEOUT_MS'];
-    <span class="missing-if-branch" title="if path not taken" >I</span>if (typeof raw === 'string' &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >raw.trim().length &gt; 0) {</span>
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (typeof raw === 'string' &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >raw.trim().length &gt; 0)</span> {
       const parsed = <span class="cstat-no" title="statement not covered" >Number.parseInt(raw, 10);</span>
 <span class="cstat-no" title="statement not covered" >      if (Number.isFinite(parsed) &amp;&amp; parsed &gt; 0) <span class="cstat-no" title="statement not covered" >return parsed;</span></span>
     }
@@ -3518,8 +3518,8 @@ export const epClient = new EuropeanParliamentClient({
             </div><!-- /wrapper -->
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
-                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at 2026-11-06T17:22:50.723Z
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-13T15:46:13.682Z
             </div>
         <script src="../../prettify.js"></script>
         <script>
