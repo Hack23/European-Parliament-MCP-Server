@@ -342,7 +342,6 @@ jobs:
           name: European Parliament MCP Server ${{ needs.prepare.outputs.version }}
           publish: false
           prerelease: ${{ needs.prepare.outputs.is_prerelease }}
-          disable-autolabeler: true
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
 
