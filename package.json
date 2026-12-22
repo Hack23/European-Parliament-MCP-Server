@@ -175,20 +175,20 @@
     "vite": "8.1.5"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "10.1.1",
-    "@stryker-mutator/vitest-runner": "10.1.1",
+    "@stryker-mutator/core": "10.2.0",
+    "@stryker-mutator/vitest-runner": "10.2.0",
     "@types/jsdom": "30.0.0",
     "@types/node": "26.6.12",
-    "@typescript-eslint/eslint-plugin": "8.75.0",
-    "@typescript-eslint/parser": "8.75.0",
+    "@typescript-eslint/eslint-plugin": "8.77.0",
+    "@typescript-eslint/parser": "8.77.0",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
     "eslint": "10.17.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "jsdom": "31.3.0",
-    "knip": "6.55.0",
+    "knip": "6.57.0",
     "license-compliance": "4.0.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "tsx": "4.23.16",
     "typedoc": "0.28.20",
     "typedoc-plugin-markdown": "4.14.1",
@@ -196,7 +196,7 @@
     "typedoc-plugin-zod": "1.4.3",
     "typescript": "npm:@typescript/typescript6@6.0.3",
     "typescript-7": "npm:typescript@7.0.2",
-    "typescript-eslint": "8.75.0",
+    "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   }
 }
