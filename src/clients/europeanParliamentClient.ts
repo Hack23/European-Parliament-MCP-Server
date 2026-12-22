@@ -705,7 +705,7 @@ export class EuropeanParliamentClient {
         loadWeeklyCorporateBodiesCache(),
         loadWeeklyMEPCache(),
       ]);
-      if (bodies !== null && bodies.metadata.scope === 'current') {
+      if (bodies?.metadata.scope === 'current') {
         const allBodies = listCachedCurrentCorporateBodies(bodies, meps)
           .map((body) => CommitteeSchema.parse(body) as Committee);
         const limit = params.limit ?? 50;
