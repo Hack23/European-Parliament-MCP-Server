@@ -186,7 +186,7 @@
     "eslint": "10.17.0",
     "globals": "17.15.1",
     "jsdom": "31.3.0",
-    "knip": "6.57.0",
+    "knip": "6.58.0",
     "license-compliance": "4.0.0",
     "prettier": "3.10.3",
     "tsx": "4.23.16",
