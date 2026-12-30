@@ -1,4 +1,4 @@
-[**European Parliament MCP Server API v1.4.76**](../../../README.md)
+[**European Parliament MCP Server API v1.4.77**](../../../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Class: LifecycleWarmupScheduler
 
-Defined in: [services/LifecycleWarmupScheduler.ts:108](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L108)
+Defined in: [services/LifecycleWarmupScheduler.ts:105](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L105)
 
 Out-of-band warmup scheduler for the lifecycle-statistics cache.
 
@@ -30,7 +30,7 @@ EP-API outage does not crash the server.
 
 > **new LifecycleWarmupScheduler**(`intervalMs?`): `LifecycleWarmupScheduler`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:125](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L125)
+Defined in: [services/LifecycleWarmupScheduler.ts:122](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L122)
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Optional override for the warmup interval. When
 
 > `private` **failedAttempts**: `number` = `0`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:114](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L114)
+Defined in: [services/LifecycleWarmupScheduler.ts:111](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L111)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:114](https://github.com/Hack23
 
 > `private` **inFlight**: [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[`LifecycleWarmupOutcome`](../type-aliases/LifecycleWarmupOutcome.md)\> \| `null` = `null`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:110](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L110)
+Defined in: [services/LifecycleWarmupScheduler.ts:107](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L107)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:110](https://github.com/Hack23
 
 > `private` `readonly` **intervalMs**: `number`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:111](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L111)
+Defined in: [services/LifecycleWarmupScheduler.ts:108](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L108)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:111](https://github.com/Hack23
 
 > `private` **lastRefreshErrorAt**: `string` \| `null` = `null`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:116](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L116)
+Defined in: [services/LifecycleWarmupScheduler.ts:113](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L113)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:116](https://github.com/Hack23
 
 > `private` **lastRefreshErrorMessage**: `string` \| `null` = `null`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:117](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L117)
+Defined in: [services/LifecycleWarmupScheduler.ts:114](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L114)
 
 ***
 
@@ -93,7 +93,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:117](https://github.com/Hack23
 
 > `private` **lastSuccessAt**: `string` \| `null` = `null`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:115](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L115)
+Defined in: [services/LifecycleWarmupScheduler.ts:112](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L112)
 
 ***
 
@@ -101,7 +101,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:115](https://github.com/Hack23
 
 > `private` **successfulAttempts**: `number` = `0`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:113](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L113)
+Defined in: [services/LifecycleWarmupScheduler.ts:110](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L110)
 
 ***
 
@@ -109,7 +109,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:113](https://github.com/Hack23
 
 > `private` **timer**: `Timeout` \| `null` = `null`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:109](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L109)
+Defined in: [services/LifecycleWarmupScheduler.ts:106](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L106)
 
 ***
 
@@ -117,7 +117,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:109](https://github.com/Hack23
 
 > `private` **totalAttempts**: `number` = `0`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:112](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L112)
+Defined in: [services/LifecycleWarmupScheduler.ts:109](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L109)
 
 ## Methods
 
@@ -125,7 +125,7 @@ Defined in: [services/LifecycleWarmupScheduler.ts:112](https://github.com/Hack23
 
 > **dispose**(): `void`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:164](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L164)
+Defined in: [services/LifecycleWarmupScheduler.ts:161](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L161)
 
 Stop the periodic refresh and clear the timer. Any in-flight refresh is
 left to settle on its own (the underlying `getLifecycleStatistics`
@@ -141,7 +141,7 @@ promise is not cancellable). Safe to call multiple times.
 
 > **getStatus**(): [`LifecycleWarmupSchedulerStatus`](../interfaces/LifecycleWarmupSchedulerStatus.md)
 
-Defined in: [services/LifecycleWarmupScheduler.ts:228](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L228)
+Defined in: [services/LifecycleWarmupScheduler.ts:225](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L225)
 
 Diagnostic snapshot of the scheduler — consumed by `get_server_health`.
 
@@ -155,7 +155,7 @@ Diagnostic snapshot of the scheduler — consumed by `get_server_health`.
 
 > **refreshNow**(): [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[`LifecycleWarmupOutcome`](../type-aliases/LifecycleWarmupOutcome.md)\>
 
-Defined in: [services/LifecycleWarmupScheduler.ts:184](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L184)
+Defined in: [services/LifecycleWarmupScheduler.ts:181](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L181)
 
 Run a single warmup attempt immediately.
 
@@ -179,7 +179,7 @@ Outcome of the attempt (success counts, in-flight share, or
 
 > **start**(`options?`): `void`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:142](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L142)
+Defined in: [services/LifecycleWarmupScheduler.ts:139](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L139)
 
 Start the periodic refresh. The first refresh runs as soon as the timer
 fires (callers wanting immediate priming should `await refreshNow()`
