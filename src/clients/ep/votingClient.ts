@@ -86,8 +86,7 @@ export class VotingClient extends BaseEPClient {
     for (const meeting of meetingsResponse.data) {
       const meetingId =
         _toSafeString(meeting['activity_id']) ||
-        _toSafeString(meeting['id']) ||
-        '';
+        _toSafeString(meeting['id']);
       if (meetingId === '') continue;
 
       try {

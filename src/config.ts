@@ -31,7 +31,7 @@ try {
 export const SERVER_NAME = 'european-parliament-mcp-server';
 
 /** Server version loaded from package.json at startup */
-export const SERVER_VERSION: string = pkg.version;
+export const SERVER_VERSION = pkg.version;
 
 /**
  * HTTP `User-Agent` header value sent with every request to the EP API.

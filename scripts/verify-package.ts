@@ -281,7 +281,7 @@ if (!existsSync(pkgPath)) {
     if (!isPackageJson(rawPkg)) {
       error(state, 'package.json could not be parsed as an object');
     } else {
-      const pkg: PackageJson = rawPkg;
+      const pkg = rawPkg;
 
       success(state, `Package: ${pkg.name ?? '(unnamed)'}@${pkg.version ?? '(no version)'}`);
 
@@ -430,7 +430,7 @@ if (!existsSync(tsconfigPath)) {
     if (!isTsConfig(rawTsconfig)) {
       warn(state, 'tsconfig.json could not be parsed as an object');
     } else {
-      const tsconfig: TsConfig = rawTsconfig;
+      const tsconfig = rawTsconfig;
       if (tsconfig.compilerOptions?.declaration !== true) {
         warn(state, 'TypeScript declarations not enabled');
       } else {

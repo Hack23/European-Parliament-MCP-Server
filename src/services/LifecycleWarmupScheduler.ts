@@ -29,10 +29,7 @@
  * @module services/LifecycleWarmupScheduler
  */
 
-import {
-  getLifecycleStatistics,
-  type LifecycleStatisticsModel,
-} from '../utils/lifecycleStatistics.js';
+import { getLifecycleStatistics } from '../utils/lifecycleStatistics.js';
 import {
   DEFAULT_LIFECYCLE_WARMUP_INTERVAL_MS,
   resolveLifecycleWarmupIntervalMs,
@@ -188,7 +185,7 @@ export class LifecycleWarmupScheduler {
     const start = Date.now();
     const promise = (async (): Promise<LifecycleWarmupOutcome> => {
       try {
-        const model: LifecycleStatisticsModel = await getLifecycleStatistics({
+        const model = await getLifecycleStatistics({
           forceRefresh: true,
         });
         const durationMs = Date.now() - start;

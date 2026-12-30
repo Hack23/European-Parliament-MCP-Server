@@ -278,7 +278,7 @@ async function fetchDocumentsForCommittee(
   dateTo: string,
 ): Promise<SourceFetchResult<LegislativeDocument>> {
   return runSource<LegislativeDocument>('documents', async (signal) => {
-    const response: PaginatedResponse<LegislativeDocument> = await epClient.getCommitteeDocuments({
+    const response = await epClient.getCommitteeDocuments({
       limit: FETCH_PAGE_LIMIT,
       abortSignal: signal,
     });
@@ -296,7 +296,7 @@ async function fetchActiveProceduresForCommittee(
   dateTo: string,
 ): Promise<SourceFetchResult<Procedure>> {
   return runSource<Procedure>('procedures', async (signal) => {
-    const response: PaginatedResponse<Procedure> = await epClient.getProcedures({
+    const response = await epClient.getProcedures({
       limit: FETCH_PAGE_LIMIT,
       abortSignal: signal,
     });

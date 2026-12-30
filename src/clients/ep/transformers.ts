@@ -47,7 +47,7 @@ import {
 /** Extract the resolved MEP identifier string. */
 function resolveMEPId(apiData: Record<string, unknown>): string {
   const identifier = firstDefined(apiData, 'identifier', '@id', 'id');
-  const idStr = toSafeString(identifier) || toSafeString(apiData['id']) || '';
+  const idStr = toSafeString(identifier) || toSafeString(apiData['id']);
   const fallbackId = idStr || 'unknown';
   const normalizedIdentifier = idStr.split('/').filter((segment) => segment !== '').pop() ?? fallbackId;
   return `person/${normalizedIdentifier}`;
@@ -55,9 +55,9 @@ function resolveMEPId(apiData: Record<string, unknown>): string {
 
 /** Build the MEP display name from available label / name fields. */
 function resolveMEPName(apiData: Record<string, unknown>): string {
-  const label = toSafeString(apiData['label']) || '';
-  const familyName = toSafeString(firstDefined(apiData, 'familyName', 'family_name')) || '';
-  const givenName = toSafeString(firstDefined(apiData, 'givenName', 'given_name')) || '';
+  const label = toSafeString(apiData['label']);
+  const familyName = toSafeString(firstDefined(apiData, 'familyName', 'family_name'));
+  const givenName = toSafeString(firstDefined(apiData, 'givenName', 'given_name'));
   return label || `${givenName} ${familyName}`.trim() || 'Unknown MEP';
 }
 
@@ -317,7 +317,7 @@ export function transformMEP(apiData: Record<string, unknown>): MEP {
   const termEndValue = toSafeString(firstDefined(apiData, 'termEnd', 'term_end'));
   const term = resolveMandateTerm(
     mandate,
-    toSafeString(firstDefined(apiData, 'termStart', 'term_start')) || '',
+    toSafeString(firstDefined(apiData, 'termStart', 'term_start')),
   );
 
   const mep: MEP = {
@@ -382,7 +382,7 @@ export function transformMEPDetails(apiData: Record<string, unknown>): MEPDetail
  * Transforms EP API plenary session data to internal {@link PlenarySession} format.
  */
 export function transformPlenarySession(apiData: Record<string, unknown>): PlenarySession {
-  const id = toSafeString(apiData['activity_id']) || toSafeString(apiData['id']) || '';
+  const id = toSafeString(apiData['activity_id']) || toSafeString(apiData['id']);
   const dateValue = resolveActivityDate(apiData);
   const localityUrl = toSafeString(apiData['hasLocality']);
   const location = extractLocation(localityUrl);
@@ -416,7 +416,7 @@ function resolveActivityDate(apiData: Record<string, unknown>): string {
  * Transforms EP API vote result data to internal {@link VotingRecord} format.
  */
 export function transformVoteResult(apiData: Record<string, unknown>, sessionId: string): VotingRecord {
-  const id = toSafeString(apiData['activity_id']) || toSafeString(apiData['id']) || '';
+  const id = toSafeString(apiData['activity_id']) || toSafeString(apiData['id']);
   const date = resolveActivityDate(apiData);
   const topic = extractMultilingualText(apiData['activity_label'] ?? apiData['label'] ?? apiData['notation']) || 'Unknown';
 

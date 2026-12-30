@@ -96,7 +96,7 @@ function resolveHttpStatus(error: unknown): number | undefined {
   const maxDepth = 10;
   const visited = new Set<object>();
 
-  let current: unknown = error;
+  let current = error;
   for (let depth = 0; depth < maxDepth && current != null; depth += 1) {
     const status = extractHttpStatus(current);
     if (status !== undefined) {
