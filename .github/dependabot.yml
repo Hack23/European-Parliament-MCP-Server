@@ -32,7 +32,7 @@ updates:
       - "npm"
     open-pull-requests-limit: 10
     versioning-strategy: increase
-    # Group minor and patch updates
+    # Group minor and patch updates.
     groups:
       stryker:
         patterns:
