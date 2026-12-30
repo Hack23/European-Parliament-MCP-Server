@@ -1,4 +1,4 @@
-[**European Parliament MCP Server API v1.4.76**](../../../README.md)
+[**European Parliament MCP Server API v1.4.77**](../../../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: LifecycleWarmupSchedulerStartOptions
 
-Defined in: [services/LifecycleWarmupScheduler.ts:43](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L43)
+Defined in: [services/LifecycleWarmupScheduler.ts:40](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L40)
 
 Options accepted by [LifecycleWarmupScheduler.start](../classes/LifecycleWarmupScheduler.md#start).
 
@@ -16,7 +16,7 @@ Options accepted by [LifecycleWarmupScheduler.start](../classes/LifecycleWarmupS
 
 > `optional` **disable?**: `boolean`
 
-Defined in: [services/LifecycleWarmupScheduler.ts:50](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L50)
+Defined in: [services/LifecycleWarmupScheduler.ts:47](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L47)
 
 Disable the interval timer entirely. Intended for unit tests that need
 deterministic, hermetic execution without background work. When `true`,

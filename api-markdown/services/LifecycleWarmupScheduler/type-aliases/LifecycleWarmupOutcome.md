@@ -1,4 +1,4 @@
-[**European Parliament MCP Server API v1.4.76**](../../../README.md)
+[**European Parliament MCP Server API v1.4.77**](../../../README.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **LifecycleWarmupOutcome** = \{ `corpusSize`: `number`; `durationMs`: `number`; `kind`: `"success"`; `totalObservations`: `number`; \} \| \{ `kind`: `"in-flight"`; \} \| \{ `durationMs`: `number`; `errorMessage`: `string`; `kind`: `"error"`; \}
 
-Defined in: [services/LifecycleWarmupScheduler.ts:57](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L57)
+Defined in: [services/LifecycleWarmupScheduler.ts:54](https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/src/services/LifecycleWarmupScheduler.ts#L54)
 
 Outcome of a single warmup attempt. Exposed for tests and for the
 scheduler's own status reporting.
