@@ -198,7 +198,7 @@ export function buildLegislativeTracking(
     documents: procedure.documents.map((docRef) => ({
       id: docRef,
       type: 'Document',
-      date: procedure.dateLastActivity || procedure.dateInitiated || '',
+      date: procedure.dateLastActivity || procedure.dateInitiated,
       title: `Reference: ${docRef}`,
     })),
     nextSteps: buildNextSteps(procedure),

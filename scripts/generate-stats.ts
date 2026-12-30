@@ -519,7 +519,7 @@ async function countItemsGroupedByMonth(
 ): Promise<{ total: number | null; monthlyCounts: number[]; error?: string }> {
   const isOrdered = options?.ordered !== false; // default: true (ordered)
   const supportsYearFilter = options?.yearFilterSupported !== false; // default: true
-  const monthlyCounts: number[] = new Array<number>(12).fill(0);
+  const monthlyCounts = new Array<number>(12).fill(0);
   let totalCount = 0;
   let outsideYearOrUndated = 0;
   let offset = 0;

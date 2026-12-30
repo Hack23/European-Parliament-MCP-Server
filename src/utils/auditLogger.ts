@@ -390,7 +390,7 @@ export class AuditLogger {
           | { then?: (onFulfilled?: unknown, onRejected?: (reason: unknown) => void) => unknown }
           | undefined;
         if (thenable && typeof thenable.then === 'function') {
-          void thenable.then(undefined, (err: unknown) => {
+          void thenable.then(undefined, (err) => {
             console.error('[AuditLogger] Async sink write failed:', err);
           });
         }
