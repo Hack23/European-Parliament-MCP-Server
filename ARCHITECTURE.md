@@ -69,7 +69,7 @@ The **European Parliament MCP Server** (v1.2.21) is a TypeScript/Node.js applica
 | **MCP Prompts** | 7 intelligence-analysis prompts |
 | **Data Source** | EP Open Data Portal API v2 |
 | **Transport** | stdio (MCP standard) |
-| **Runtime** | Node.js 26+ / TypeScript 6.0.3 |
+| **Runtime** | Node.js >=26.0.0 / TypeScript 7.0.2 (TypeScript 6.0.3 compatibility) |
 | **Security** | 4-layer: Zod → Rate Limiting → Audit Logging → GDPR |
 
 ---
@@ -475,17 +475,18 @@ flowchart TD
 
 | Layer | Technology | Version | Purpose |
 |-------|-----------|---------|---------|
-| **Runtime** | Node.js | 26+ | Server runtime |
-| **Language** | TypeScript | 6.0.3 | Type-safe implementation |
-| **MCP SDK** | @modelcontextprotocol/sdk | 1.29.0 | MCP protocol implementation |
-| **Validation** | Zod | 4.4.3 | Runtime schema validation and branded types |
-| **HTTP Client** | undici | 8.2.0 | Fast HTTP/1.1 client for EP API requests |
-| **Caching** | lru-cache | 11.3.6 | LRU cache (500 entries, 15-min TTL) |
-| **Testing** | Vitest | latest | Unit and integration testing |
-| **Linting** | ESLint | 10.3.0 | Code quality enforcement |
-| **Unused Detection** | Knip | latest | Dead code detection |
-| **Build** | tsc | 6.0.3 | TypeScript compilation |
-| **Package Manager** | npm | 10.x | Dependency management |
+| **Runtime** | Node.js | >=26.0.0 | Minimum server runtime |
+| **Package manager** | npm | >=10.0.0 | Package installation and scripts |
+| **Compiler** | TypeScript | 7.0.2 | Primary compiler via the `typescript-7` alias |
+| **Compatibility compiler** | TypeScript | 6.0.3 | Compatibility package via the `typescript` alias |
+| **MCP SDK** | @modelcontextprotocol/sdk | 1.32.3 | MCP protocol implementation |
+| **Validation** | Zod | 4.6.7 | Runtime schema validation and branded types |
+| **HTTP Client** | undici | 8.14.1 | Fast HTTP/1.1 client for EP API requests |
+| **Caching** | lru-cache | 11.6.8 | LRU cache (500 entries, 15-min TTL) |
+| **Testing** | Vitest | 5.1.2 | Unit and integration testing |
+| **Linting** | ESLint | 10.17.0 | Code quality enforcement |
+| **Unused Detection** | Knip | 6.59.0 | Dead code detection |
+| **Build** | tsc | 7.0.2 | TypeScript compilation |
 
 ---
 

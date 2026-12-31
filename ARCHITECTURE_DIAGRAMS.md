@@ -117,7 +117,7 @@ graph TB
         CLIENT[MCP Client<br/><i>Claude, VS Code, Custom</i>]
     end
     
-    subgraph "MCP Server [Node.js 25.x]"
+    subgraph "MCP Server [Node.js 26.x+]"
         SERVER["MCP Protocol Handler<br/><i>@modelcontextprotocol/sdk</i>"]
         
         subgraph "Business Logic"

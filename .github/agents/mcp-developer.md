@@ -126,6 +126,6 @@ export const toolNameToolMetadata = {
 
 ## Remember
 
-- 62 tools, 9 resources, 7 prompts. TypeScript 6.0.2, Node.js 25, stdio transport
+- 62 tools, 9 resources, 7 prompts. TypeScript 7.0.2 primary, Node.js >=26, stdio transport
 - Treat every tool description as a trust boundary against prompt-injection (OWASP LLM Security Policy)
 - Reference `.github/skills/mcp-server-development/SKILL.md` for detailed patterns

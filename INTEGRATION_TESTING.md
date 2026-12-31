@@ -248,7 +248,7 @@ If you change the canonical fixture factory in `tests/fixtures/osint/index.ts` (
 
 ### Prerequisites
 
-- Node.js 25.x or higher
+- Node.js 26.x or higher
 - npm 10.0.0 or higher
 - Network access to `https://data.europarl.europa.eu`
 
