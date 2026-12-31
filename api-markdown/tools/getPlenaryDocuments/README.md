@@ -1,4 +1,4 @@
-[**European Parliament MCP Server API v1.4.78**](../../README.md)
+[**European Parliament MCP Server API v1.4.80**](../../README.md)
 
 ***
 
