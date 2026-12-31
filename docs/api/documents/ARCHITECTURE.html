@@ -145,7 +145,7 @@
 </tr>
 <tr>
 <td><strong>Runtime</strong></td>
-<td>Node.js 26+ / TypeScript 6.0.3</td>
+<td>Node.js &gt;=26.0.0 / TypeScript 7.1.2 (TypeScript 6.0.3 compatibility)</td>
 </tr>
 <tr>
 <td><strong>Security</strong></td>
@@ -753,68 +753,74 @@
 <tr>
 <td><strong>Runtime</strong></td>
 <td>Node.js</td>
-<td>26+</td>
-<td>Server runtime</td>
+<td>&gt;=26.0.0</td>
+<td>Minimum server runtime</td>
 </tr>
 <tr>
-<td><strong>Language</strong></td>
+<td><strong>Package manager</strong></td>
+<td>npm</td>
+<td>&gt;=10.0.0</td>
+<td>Package installation and scripts</td>
+</tr>
+<tr>
+<td><strong>Compiler</strong></td>
+<td>TypeScript</td>
+<td>7.1.2</td>
+<td>Primary compiler via the <code>typescript-7</code> npm alias</td>
+</tr>
+<tr>
+<td><strong>Compatibility compiler</strong></td>
 <td>TypeScript</td>
 <td>6.0.3</td>
-<td>Type-safe implementation</td>
+<td>Compatibility package</td>
 </tr>
 <tr>
 <td><strong>MCP SDK</strong></td>
 <td>@modelcontextprotocol/sdk</td>
-<td>1.29.0</td>
+<td>1.32.3</td>
 <td>MCP protocol implementation</td>
 </tr>
 <tr>
 <td><strong>Validation</strong></td>
 <td>Zod</td>
-<td>4.4.3</td>
+<td>4.6.7</td>
 <td>Runtime schema validation and branded types</td>
 </tr>
 <tr>
 <td><strong>HTTP Client</strong></td>
 <td>undici</td>
-<td>8.2.0</td>
+<td>8.14.1</td>
 <td>Fast HTTP/1.1 client for EP API requests</td>
 </tr>
 <tr>
 <td><strong>Caching</strong></td>
 <td>lru-cache</td>
-<td>11.3.6</td>
+<td>11.6.8</td>
 <td>LRU cache (500 entries, 15-min TTL)</td>
 </tr>
 <tr>
 <td><strong>Testing</strong></td>
 <td>Vitest</td>
-<td>latest</td>
+<td>5.1.2</td>
 <td>Unit and integration testing</td>
 </tr>
 <tr>
 <td><strong>Linting</strong></td>
 <td>ESLint</td>
-<td>10.3.0</td>
+<td>10.17.0</td>
 <td>Code quality enforcement</td>
 </tr>
 <tr>
 <td><strong>Unused Detection</strong></td>
 <td>Knip</td>
-<td>latest</td>
+<td>6.59.0</td>
 <td>Dead code detection</td>
 </tr>
 <tr>
 <td><strong>Build</strong></td>
 <td>tsc</td>
-<td>6.0.3</td>
+<td>7.1.2</td>
 <td>TypeScript compilation</td>
-</tr>
-<tr>
-<td><strong>Package Manager</strong></td>
-<td>npm</td>
-<td>10.x</td>
-<td>Dependency management</td>
 </tr>
 </tbody>
 </table>

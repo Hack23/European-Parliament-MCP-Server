@@ -185,7 +185,7 @@ Document system architecture using C4 model abstraction levels. Covers:
 ---
 
 ### ⚙️ [github-actions-workflows](./github-actions-workflows/SKILL.md)
-**Secure CI/CD with 12 GitHub Actions workflows — Node.js 25, TypeScript 6.0.2, SLSA Level 3**
+**Secure CI/CD with 12 GitHub Actions workflows — Node.js >=26, TypeScript 7.1.2, SLSA Level 3**
 
 Create and maintain the 8-stage CI/CD pipeline for this MCP server. Covers:
 - 12 workflows: test-and-report, codeql, release, integration-tests, sbom-generation, slsa-provenance, scorecard, refresh-stats, dependency-review, labeler, setup-labels, copilot-setup-steps

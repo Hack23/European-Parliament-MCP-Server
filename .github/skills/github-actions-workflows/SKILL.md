@@ -1,6 +1,6 @@
 ---
 name: github-actions-workflows
-description: Secure CI/CD workflows with GitHub Actions for TypeScript 6.0.2 / Node.js 25 MCP server — 12 pipelines, SLSA Level 3, SBOM, OpenSSF Scorecard
+description: Secure CI/CD workflows with GitHub Actions for TypeScript 7.1.2 / Node.js >=26 MCP server — 12 pipelines, SLSA Level 3, SBOM, OpenSSF Scorecard
 license: Apache-2.0
 ---
 
@@ -8,7 +8,7 @@ license: Apache-2.0
 
 ## Purpose
 
-Create and maintain secure, efficient CI/CD pipelines using GitHub Actions for this TypeScript 6.0.2 / Node.js 25 MCP server project with 12 automated workflows.
+Create and maintain secure, efficient CI/CD pipelines using GitHub Actions for this TypeScript 7.1.2 / Node.js >=26 MCP server project with 12 automated workflows.
 
 ## When to Use
 
@@ -31,7 +31,7 @@ Create and maintain secure, efficient CI/CD pipelines using GitHub Actions for t
 | 7. Continuous Monitoring | `scorecard.yml` | Push, Weekly | OpenSSF Scorecard |
 | 8. Repository Management | `setup-labels.yml`, `copilot-setup-steps.yml`, `refresh-stats.yml` | Manual, Push, Schedule | Labels, Copilot environment, Stats refresh |
 
-## CI/CD Pattern (Node.js 25 + TypeScript 6.0.2)
+## CI/CD Pattern (Node.js >=26 + TypeScript 7.1.2)
 
 ```yaml
 name: Test and Report

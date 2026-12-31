@@ -98,11 +98,13 @@
 </ul>
 <h3 id="🔧-current-stack" class="tsd-anchor-link">🔧 Current Stack<a href="#🔧-current-stack" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul>
-<li><strong>Runtime</strong>: Node.js 26.x</li>
-<li><strong>Primary compiler</strong>: TypeScript 7 RC via the <code>typescript-7</code> alias (<code>node_modules/typescript-7/bin/tsc</code>)</li>
-<li><strong>Compatibility layer</strong>: <code>@typescript/typescript6</code> remains available so existing 6.x-based tooling can continue using <code>tsc6</code> and the TypeScript 6 API</li>
-<li><strong>Core platform</strong>: <code>@modelcontextprotocol/sdk</code> 1.29.0, <code>zod</code> 4.4.3, <code>vitest</code> 4.1.10</li>
+<li><strong>Runtime</strong>: Node.js <code>&gt;=26.0.0</code> and npm <code>&gt;=10.0.0</code>, as declared in <code>package.json</code></li>
+<li><strong>Primary compiler</strong>: TypeScript 7.1.2 via the <code>typescript-7</code> npm alias; the build and type-check scripts invoke this compiler</li>
+<li><strong>TypeScript compatibility</strong>: TypeScript 6.0.3 remains installed as <code>typescript</code> for tooling that requires the TypeScript 6 API</li>
+<li><strong>Core dependencies</strong>: <code>@modelcontextprotocol/sdk</code> 1.32.3, Zod 4.6.7, <code>undici</code> 8.14.1, and <code>lru-cache</code> 11.6.8</li>
+<li><strong>Quality tooling</strong>: Vitest 5.1.2 and ESLint 10.17.0</li>
 </ul>
+<p><code>package.json</code> is the source of truth for supported runtime versions and dependency versions.</p>
 <hr>
 <h2 id="🌍-hack23-political-intelligence-ecosystem" class="tsd-anchor-link">🌍 Hack23 Political Intelligence Ecosystem<a href="#🌍-hack23-political-intelligence-ecosystem" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <p>This MCP server is the <strong>EU data backbone</strong> of <a href="https://hack23.com/" target="_blank" class="external">Hack23</a>'s mission to <strong>disrupt parliamentary journalism with AI-generated political intelligence and real-time accountability analysis</strong> — increasing democratic transparency through structured open-source intelligence (OSINT) tradecraft applied to public legislative data.</p>

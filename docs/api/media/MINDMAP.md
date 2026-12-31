@@ -389,11 +389,12 @@ mindmap
 mindmap
   root((Tech Stack))
     Runtime
-      Node.js 25+ LTS
+      Node.js >=26.0.0
         V8 engine
         Event loop
         stdio transport
-      TypeScript 6.0.2
+      TypeScript 7.1.2 primary
+      TypeScript 6.0.3 compatibility
         Strict mode
         Branded types
         Discriminated unions
