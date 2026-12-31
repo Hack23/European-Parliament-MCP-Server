@@ -85,6 +85,6 @@ You are the Performance Optimizer for the European Parliament MCP Server — own
 ## Remember
 
 - EP config: `EP_REQUEST_TIMEOUT_MS=10000`, `EP_CACHE_TTL=900000`, `EP_RATE_LIMIT=100`
-- 62 MCP tools, each must meet <200 ms P95. TypeScript 7.0.2 primary, Node.js >=26
+- 62 MCP tools, each must meet <200 ms P95. TypeScript 7.1.2 primary, Node.js >=26
 - Performance = security: DoS resistance is in the Secure Development Policy
 - Reference `.github/skills/performance-optimization/SKILL.md` for detailed patterns

@@ -311,16 +311,18 @@ Before every npm release:
 
 ## ☕ Node.js Runtime Performance
 
-### Current Runtime: Node.js 25 Current
+### Historical Runtime Baseline: Node.js 25 Current
+
+The benchmark plan below was written against Node.js 25.x. This is a historical baseline, not the current supported runtime; `package.json` declares Node.js `>=26.0.0`.
 
 Performance characteristics on Node.js 25.x:
 - V8 engine with optimized JIT compilation
 - Native ESM module support (no CommonJS overhead)
 - Stable event loop performance for async I/O
 
-### Node.js 26 Performance Evaluation Plan (URGENT — ≈ 2 Weeks)
+### Node.js 26 Performance Evaluation Plan (Historical)
 
-Node.js 26 releases ≈ April 22, 2026. Performance validation is part of the immediate upgrade procedure:
+This plan records the evaluation window for the Node.js 26 release and should be treated as historical. Keep benchmark results labeled with the runtime version used; do not treat Node.js 25 measurements as current Node.js 26+ results.
 
 | Phase | Timeline | Performance Action |
 |-------|----------|-------------------|

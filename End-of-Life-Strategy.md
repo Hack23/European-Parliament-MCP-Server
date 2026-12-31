@@ -11,12 +11,12 @@
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Owner-CEO-0A66C2?style=for-the-badge" alt="Owner"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Version-3.4-555?style=for-the-badge" alt="Version"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Version-3.5-555?style=for-the-badge" alt="Version"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Effective-2026--03--12-success?style=for-the-badge" alt="Effective Date"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Review-Annual-orange?style=for-the-badge" alt="Review Cycle"/></a>
 </p>
 
-**📋 Document Owner:** CEO | **📄 Version:** 3.4 | **📅 Last Updated:** 2026-12-31 (UTC)
+**📋 Document Owner:** CEO | **📄 Version:** 3.5 | **📅 Last Updated:** 2026-12-31 (UTC)
 **🔄 Review Cycle:** Annual | **⏰ Next Review:** 2027-04-21  
 **🏷️ Classification:** Public (Open Source MCP Server)
 
@@ -45,7 +45,7 @@
 
 ### **📋 Strategic Objective**
 
-The European Parliament MCP Server will maintain its current technology stack, using Node.js `>=26.0.0`, npm `>=10.0.0`, TypeScript 7.0.2 as its primary compiler, and TypeScript 6.0.3 for compatibility. Dependency versions are tracked in `package.json` and maintained with comprehensive automated testing and security validation, following Hack23 AB's **"Living on the Edge"** philosophy.
+The European Parliament MCP Server will maintain its current technology stack, using Node.js `>=26.0.0`, npm `>=10.0.0`, TypeScript 7.1.2 as its primary compiler, and TypeScript 6.0.3 for compatibility. Dependency versions are tracked in `package.json` and maintained with comprehensive automated testing and security validation, following Hack23 AB's **"Living on the Edge"** philosophy.
 
 This strategy aligns with [Hack23 AB's Vulnerability Management Policy](https://github.com/Hack23/ISMS-PUBLIC/blob/main/Vulnerability_Management.md).
 
@@ -66,7 +66,7 @@ graph TB
     subgraph "🏗️ Core Runtime"
         NODE[Node.js >=26.0.0]
         NPM[npm >=10.0.0]
-        TS[TypeScript 7.0.2 primary]
+        TS[TypeScript 7.1.2 primary]
         TS6[TypeScript 6.0.3 compatibility]
     end
     subgraph "📦 Key Dependencies"
@@ -80,7 +80,7 @@ graph TB
     end
     subgraph "🔧 Build & Distribution"
         GHA[GitHub Actions]
-        TSC[TypeScript 7.0.2 compiler]
+        TSC[TypeScript 7.1.2 compiler]
     end
 
     NODE --> TS --> MCP & ZOD & UND & LRU
@@ -97,8 +97,8 @@ graph TB
 |-----------|----------------|----------|------------|---------------|
 | **Node.js** | >=26.0.0 (package engine requirement) | April 2029 | 🟢 Low | Node.js 26 is the current production baseline and entered LTS in October 2026; evaluate later releases through the CI strategy. |
 | **Node.js 27** | Releasing April 2027 (nightly testing) | April 2030 | 🟢 Low | New annual release model; every release becomes LTS. Nightly builds tested in CI. |
-| **TypeScript compiler** | 7.0.2 (`typescript-7` alias) | Active | 🟢 Low | Primary compiler used by build and type-check scripts; follow supported releases. |
-| **TypeScript compatibility** | 6.0.3 (`typescript` alias) | Active | 🟢 Low | Retained for tooling that requires the TypeScript 6 package/API. |
+| **TypeScript compiler** | 7.1.2 (`typescript-7` npm alias) | Active | 🟢 Low | Primary compiler used by build and type-check scripts; follow supported releases. |
+| **TypeScript compatibility** | 6.0.3 (`typescript` package) | Active | 🟢 Low | Retained for tooling that requires the TypeScript 6 package/API. |
 | **MCP SDK** | 1.32.3 | Active | 🟡 Medium | Track protocol evolution and update the pinned package version. |
 | **Zod** | 4.6.7 | Active | 🟢 Low | Follow supported releases and update the pinned package version. |
 | **Vitest** | 5.1.2 | Active | 🟢 Low | Follow supported releases and update the pinned package version. |
@@ -107,7 +107,7 @@ graph TB
 | **GitHub-hosted runner** | ubuntu-26.04 | April 2029+ | 🟢 Low | Migrate to ubuntu-28.04 when available |
 
 > ✅ **Node.js 26 is the current production baseline.** `package.json` declares Node.js `>=26.0.0` and npm `>=10.0.0`.
-> ✅ **TypeScript 7.0.2 is the primary compiler.** TypeScript 6.0.3 remains installed via the `typescript` alias for compatibility; package aliases and versions are declared in `package.json`.
+> ✅ **TypeScript 7.1.2 is the primary compiler.** TypeScript 6.0.3 remains installed as the `typescript` package for compatibility; package versions are declared in `package.json`.
 
 ### **📅 Key Dates**
 
@@ -433,7 +433,7 @@ Post-Migration Validation:
 
 ### **TypeScript Version Upgrade**
 
-The current compiler is TypeScript 7.0.2, installed through the `typescript-7` alias and used by the build and type-check scripts. TypeScript 6.0.3 remains installed through the `typescript` alias (`@typescript/typescript6`) for tooling that still requires the TypeScript 6 package/API.
+The current compiler is TypeScript 7.1.2, installed through the `typescript-7` npm alias and used by the build and type-check scripts. TypeScript 6.0.3 remains installed as the `typescript` package for tooling that still requires the TypeScript 6 package/API.
 
 ```
 Step 1: Update the pinned compiler alias/version in package.json
@@ -514,6 +514,7 @@ Step 6: Publish new version
 | 3.2 | 2026-05-05 | CEO | **Node.js 26 migration COMPLETED:** Updated production runtime to Node.js 26.x; retired Node.js 25 (EOL April 22, 2026); updated Technology Lifecycle Matrix, Gantt chart, Key Dates, Version Strategy; added Node.js 27 nightly CI testing to integration-tests.yml matrix (`continue-on-error: true`); marked Node.js 25 → 26 transition checklist as completed |
 | 3.3 | 2026-06-13 | CEO | **Ubuntu 26.04 runner migration COMPLETED:** All 14 GitHub Actions workflows updated from `ubuntu-latest` to `ubuntu-26.04`; added GitHub-hosted runner row to Technology Lifecycle Matrix; updated WORKFLOWS.md SLSA table |
 | 3.4 | 2026-12-31 | CEO | Refreshed the documented stack from `package.json`: Node.js/npm requirements, TypeScript 7 primary compiler and TypeScript 6 compatibility version, and pinned MCP SDK, Zod, and Vitest versions; marked Node.js 26 LTS promotion complete |
+| 3.5 | 2026-12-31 | CEO | Updated TypeScript compiler dependencies to TypeScript 7.1.2 primary and TypeScript 6.0.3 compatibility; synchronized stack references with `package.json` |
 
 ---
 

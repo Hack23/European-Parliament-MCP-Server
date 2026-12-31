@@ -393,7 +393,7 @@ mindmap
         V8 engine
         Event loop
         stdio transport
-      TypeScript 7.0.2 primary
+      TypeScript 7.1.2 primary
       TypeScript 6.0.3 compatibility
         Strict mode
         Branded types

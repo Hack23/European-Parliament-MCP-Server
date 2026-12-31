@@ -10,7 +10,7 @@
 
 ## Project Overview
 
-**European Parliament MCP Server** — Model Context Protocol server for European Parliament Open Data. TypeScript 7.0.2 primary compiler (TypeScript 6.0.3 compatibility), Node.js >=26, strict mode, Zod 4.6.7 validation. ISMS-compliant (ISO 27001, NIST CSF 2.0, CIS Controls v8.1), GDPR-ready, SLSA Level 3.
+**European Parliament MCP Server** — Model Context Protocol server for European Parliament Open Data. TypeScript 7.1.2 primary compiler (TypeScript 6.0.3 compatibility), Node.js >=26, strict mode, Zod 4.6.7 validation. ISMS-compliant (ISO 27001, NIST CSF 2.0, CIS Controls v8.1), GDPR-ready, SLSA Level 3.
 
 **Scale:** 62 MCP tools (8 core + 3 advanced + 15 OSINT + 8 phase 4 + 15 phase 5 + 13 feed) · 9 resources · 7 prompts · 1130+ unit tests · 71 E2E test cases · 80%+ coverage · <200ms API responses.
 

@@ -108,8 +108,8 @@ The **European Parliament MCP Server** implements the [Model Context Protocol (M
 ### 🔧 Current Stack
 
 - **Runtime**: Node.js `>=26.0.0` and npm `>=10.0.0`, as declared in `package.json`
-- **Primary compiler**: TypeScript 7.0.2 via the `typescript-7` alias; the build and type-check scripts invoke this compiler
-- **TypeScript compatibility**: TypeScript 6.0.3 is retained through the `typescript` alias to `@typescript/typescript6`
+- **Primary compiler**: TypeScript 7.1.2 via the `typescript-7` npm alias; the build and type-check scripts invoke this compiler
+- **TypeScript compatibility**: TypeScript 6.0.3 remains installed as `typescript` for tooling that requires the TypeScript 6 API
 - **Core dependencies**: `@modelcontextprotocol/sdk` 1.32.3, Zod 4.6.7, `undici` 8.14.1, and `lru-cache` 11.6.8
 - **Quality tooling**: Vitest 5.1.2 and ESLint 10.17.0
 

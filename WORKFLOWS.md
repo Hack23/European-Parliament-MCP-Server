@@ -326,7 +326,7 @@ prepare → build-validation → unit-tests → report
 | Job | Steps | Artifacts |
 |-----|-------|-----------|
 | **prepare** | Setup Node.js 26, `npm ci`, cache dependencies | Cached `node_modules` |
-| **build-validation** | `tsc --noEmit` (TypeScript 7.0.2 via `typescript-7`), ESLint, Knip, `npm run build`, license check, SBOM quality | Build artifacts, SBOM report |
+| **build-validation** | `tsc --noEmit` (TypeScript 7.1.2 via `typescript-7`), ESLint, Knip, `npm run build`, license check, SBOM quality | Build artifacts, SBOM report |
 | **unit-tests** | `npm run test:coverage`, coverage threshold check, Codecov upload | Coverage reports (lcov, JSON) |
 | **report** | Combine artifacts, generate test summary, PR comment | Combined test report |
 

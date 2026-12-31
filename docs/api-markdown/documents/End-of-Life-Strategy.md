@@ -17,12 +17,12 @@
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Owner-CEO-0A66C2?style=for-the-badge" alt="Owner"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Version-2.0-555?style=for-the-badge" alt="Version"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Version-3.5-555?style=for-the-badge" alt="Version"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Effective-2026--03--12-success?style=for-the-badge" alt="Effective Date"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Review-Annual-orange?style=for-the-badge" alt="Review Cycle"/></a>
 </p>
 
-**📋 Document Owner:** CEO | **📄 Version:** 3.2 | **📅 Last Updated:** 2026-05-05 (UTC)  
+**📋 Document Owner:** CEO | **📄 Version:** 3.5 | **📅 Last Updated:** 2026-12-31 (UTC)
 **🔄 Review Cycle:** Annual | **⏰ Next Review:** 2027-04-21  
 **🏷️ Classification:** Public (Open Source MCP Server)
 
@@ -51,7 +51,7 @@
 
 ### **📋 Strategic Objective**
 
-The European Parliament MCP Server will maintain its current technology stack, utilizing modern TypeScript 7 RC / TypeScript 6 compatibility tooling with Node.js 26 and the MCP SDK, following Hack23 AB's **"Living on the Edge"** philosophy — maintaining latest stable releases with comprehensive automated testing and security validation.
+The European Parliament MCP Server will maintain its current technology stack, using Node.js `>=26.0.0`, npm `>=10.0.0`, TypeScript 7.1.2 as its primary compiler, and TypeScript 6.0.3 for compatibility. Dependency versions are tracked in `package.json` and maintained with comprehensive automated testing and security validation, following Hack23 AB's **"Living on the Edge"** philosophy.
 
 This strategy aligns with [Hack23 AB's Vulnerability Management Policy](https://github.com/Hack23/ISMS-PUBLIC/blob/main/Vulnerability_Management.md).
 
@@ -70,24 +70,28 @@ This strategy aligns with [Hack23 AB's Vulnerability Management Policy](https://
 ```mermaid
 graph TB
     subgraph "🏗️ Core Runtime"
-        NODE[Node.js 26.x Current]
-        TS[TypeScript 6.0.3]
+        NODE[Node.js >=26.0.0]
+        NPM[npm >=10.0.0]
+        TS[TypeScript 7.1.2 primary]
+        TS6[TypeScript 6.0.3 compatibility]
     end
     subgraph "📦 Key Dependencies"
-        MCP["@modelcontextprotocol/sdk"]
-        ZOD[Zod 4.x]
+        MCP["@modelcontextprotocol/sdk 1.32.3"]
+        ZOD[Zod 4.6.7]
+        UND[undici 8.14.1]
+        LRU[lru-cache 11.6.8]
     end
     subgraph "🧪 Testing"
-        VIT[Vitest]
+        VIT[Vitest 5.1.2]
     end
     subgraph "🔧 Build & Distribution"
-        NPM[npm Registry]
         GHA[GitHub Actions]
-        TSC[tsc Compiler]
+        TSC[TypeScript 7.1.2 compiler]
     end
 
-    NODE --> TS --> MCP & ZOD
-    TS --> TSC --> NPM
+    NODE --> TS --> MCP & ZOD & UND & LRU
+    NODE --> NPM
+    TS --> TSC
     VIT --> GHA
 ```
 
@@ -97,18 +101,19 @@ graph TB
 
 | Component | Current Version | EOL Date | Risk Level | Migration Path |
 |-----------|----------------|----------|------------|---------------|
-| **Node.js** | >=26.0.0 (26.x Current) | April 2029 | 🟢 Low | Node.js 26 is the current stable release (released April 22, 2026). LTS promotion October 2026; 36-month runway. |
+| **Node.js** | >=26.0.0 (package engine requirement) | April 2029 | 🟢 Low | Node.js 26 is the current production baseline and entered LTS in October 2026; evaluate later releases through the CI strategy. |
 | **Node.js 27** | Releasing April 2027 (nightly testing) | April 2030 | 🟢 Low | New annual release model; every release becomes LTS. Nightly builds tested in CI. |
-| **TypeScript** | 6.0.3 | Active | 🟢 Low | Stay on 6.0.x until the next supported minor |
-| **MCP SDK** | Latest | Active | 🟡 Medium | Track protocol evolution |
-| **Zod** | ^4.3.6 (4.x) | Active | 🟢 Low | Follow semver updates |
-| **Vitest** | Latest | Active | 🟢 Low | Follow semver updates |
-| **npm** | Registry | Indefinite | 🟢 Low | N/A |
+| **TypeScript compiler** | 7.1.2 (`typescript-7` npm alias) | Active | 🟢 Low | Primary compiler used by build and type-check scripts; follow supported releases. |
+| **TypeScript compatibility** | 6.0.3 (`typescript` package) | Active | 🟢 Low | Retained for tooling that requires the TypeScript 6 package/API. |
+| **MCP SDK** | 1.32.3 | Active | 🟡 Medium | Track protocol evolution and update the pinned package version. |
+| **Zod** | 4.6.7 | Active | 🟢 Low | Follow supported releases and update the pinned package version. |
+| **Vitest** | 5.1.2 | Active | 🟢 Low | Follow supported releases and update the pinned package version. |
+| **npm** | >=10.0.0 | Active | 🟢 Low | Use a supported npm release meeting the package engine requirement. |
 | **GitHub Actions** | Latest | Indefinite | 🟢 Low | Pin action versions |
 | **GitHub-hosted runner** | ubuntu-26.04 | April 2029+ | 🟢 Low | Migrate to ubuntu-28.04 when available |
 
-> ✅ **Node.js 26 is now the active production runtime.** Node.js 25 (odd-numbered Current-only release) reached EOL on April 22, 2026 when Node.js 26 released. Migration completed.
-> ✅ **TypeScript 6.0.3 is now the active compiler baseline.** TypeScript 5.9.x is retained only as the previous stable line and is no longer part of the active toolchain.
+> ✅ **Node.js 26 is the current production baseline.** `package.json` declares Node.js `>=26.0.0` and npm `>=10.0.0`.
+> ✅ **TypeScript 7.1.2 is the primary compiler.** TypeScript 6.0.3 remains installed as the `typescript` package for compatibility; package versions are declared in `package.json`.
 
 ### **📅 Key Dates**
 
@@ -116,7 +121,7 @@ graph TB
 |-------|------|----------------|
 | **Node.js 25 EOL** | **April 22, 2026** ✅ | **COMPLETED — Upgraded to Node.js 26** |
 | **Node.js 26 release** | **April 22, 2026** ✅ | **COMPLETED — engines field and CI/CD updated** |
-| Node.js 26 LTS promotion | October 2026 | Confirmed long-term support; 36-month runway confirmed |
+| **Node.js 26 LTS promotion** | **October 2026** ✅ | **COMPLETED — Continue monitoring upstream support** |
 | Node.js 26 maintenance | October 2028 | Security-only updates; begin evaluating Node.js 27 |
 | Node.js 27 Alpha opens | October 2026 | Begin CI testing on alpha channel (new release model) |
 | Node.js 27 Current release | April 2027 | Stabilization; evaluate for production (new model: every release = LTS) |
@@ -217,13 +222,13 @@ gantt
 
 Following the **"Living on the Edge"** philosophy from [Vulnerability Management Policy](https://github.com/Hack23/ISMS-PUBLIC/blob/main/Vulnerability_Management.md):
 
-1. **Track Latest Current:** Running Node.js 26.x (Current) in production — upgraded from Node.js 25 on April 22, 2026
-2. **LTS Track:** Node.js 26 is the last even-numbered LTS; LTS promotion in October 2026 provides 36-month support runway
+1. **Track Supported Runtime:** Maintain the `>=26.0.0` production baseline declared in `package.json`
+2. **LTS Track:** Node.js 26 entered LTS in October 2026; monitor upstream lifecycle and evaluate subsequent releases
 3. **Alpha CI Integration:** Add Node.js alpha releases to CI matrix as soon as the alpha channel opens (per Node.js project guidance for library authors)
 4. **Nightly CI Testing:** Node.js 27 nightly builds tested in CI integration-tests matrix (`continue-on-error: true`)
 5. **Early Testing:** Begin production evaluation during the Current phase (April–October)
 6. **Rapid Adoption:** Migrate to new LTS within 1 month of LTS promotion (October)
-7. **CI Matrix:** Test against current (26.x stable) and next (27-nightly, experimental)
+7. **CI Matrix:** Test against the supported Node.js 26 line and the next experimental release when available
 8. **Automated Alerts:** Dependabot monitors for Node.js security updates
 
 > ✅ **Node.js 26 upgrade COMPLETED (May 2026).** Node.js 25 (odd-numbered, Current-only) reached End-of-Life on April 22, 2026. Migration documented in the [Node.js 25 → 26 Transition Plan](#-nodejs-25--26-transition-plan-completed) below.
@@ -389,9 +394,9 @@ The project reaches End-of-Life when any of the following occur:
 
 ## 🔧 Migration Procedures
 
-### **Node.js Version Upgrade (Current Model — Node.js 26)**
+### **Node.js Version Upgrade (Current Baseline — Node.js 26+)**
 
-Node.js 26 is the **current production runtime** (upgraded from Node.js 25 in May 2026). Node.js 26 is the last even-numbered release under the old model and will receive LTS promotion in October 2026. The upgrade procedure has been completed:
+The package declares Node.js `>=26.0.0` as its minimum runtime. Node.js 26 entered LTS in October 2026; the completed Node.js 25-to-26 transition is recorded above. Future runtime changes should update the `engines` field, CI configuration, and this strategy together.
 
 ```
 COMPLETED: Upgrade to Node.js 26 (May 2026):
@@ -434,14 +439,14 @@ Post-Migration Validation:
 
 ### **TypeScript Version Upgrade**
 
-The project has started the TypeScript 7 migration. The current configuration uses TypeScript 7 RC as the primary compiler via the `typescript-7` alias while keeping the `@typescript/typescript6` compatibility package available for tooling that still expects the TypeScript 6 API and the `tsc6` executable.
+The current compiler is TypeScript 7.1.2, installed through the `typescript-7` npm alias and used by the build and type-check scripts. TypeScript 6.0.3 remains installed as the `typescript` package for tooling that still requires the TypeScript 6 package/API.
 
 ```
-Step 1: Keep TypeScript 7 RC as the primary compiler for builds and type-checking
-Step 2: Maintain the TypeScript 6 compatibility package for existing tooling and `tsc6`
-Step 3: Review tsconfig.json and compiler options for TypeScript 7 compatibility
-Step 4: Fix any new type errors and update CI scripts if required
-Step 5: Run full test suite and publish the migration-ready release
+Step 1: Update the pinned compiler alias/version in package.json
+Step 2: Review tsconfig.json and compiler options for compatibility
+Step 3: Run build, type-check, lint, and the full test suite
+Step 4: Update this strategy and README.md to match package.json
+Step 5: Publish the validated release
 ```
 
 ### **MCP SDK Upgrade**
@@ -514,6 +519,8 @@ Step 6: Publish new version
 | 3.1 | 2026-04-21 | CEO | Documentation review — verified accuracy of current state; confirmed Node.js 25 EOL is imminent (Node.js 26 releasing this week, ≈ April 22, 2026); updated test count references from "2500+/2600+" to "1130+ unit tests and 71 E2E tests"; aligned references with ARCHITECTURE.md and WORKFLOWS.md |
 | 3.2 | 2026-05-05 | CEO | **Node.js 26 migration COMPLETED:** Updated production runtime to Node.js 26.x; retired Node.js 25 (EOL April 22, 2026); updated Technology Lifecycle Matrix, Gantt chart, Key Dates, Version Strategy; added Node.js 27 nightly CI testing to integration-tests.yml matrix (`continue-on-error: true`); marked Node.js 25 → 26 transition checklist as completed |
 | 3.3 | 2026-06-13 | CEO | **Ubuntu 26.04 runner migration COMPLETED:** All 14 GitHub Actions workflows updated from `ubuntu-latest` to `ubuntu-26.04`; added GitHub-hosted runner row to Technology Lifecycle Matrix; updated WORKFLOWS.md SLSA table |
+| 3.4 | 2026-12-31 | CEO | Refreshed the documented stack from `package.json`: Node.js/npm requirements, TypeScript 7 primary compiler and TypeScript 6 compatibility version, and pinned MCP SDK, Zod, and Vitest versions; marked Node.js 26 LTS promotion complete |
+| 3.5 | 2026-12-31 | CEO | Updated TypeScript compiler dependencies to TypeScript 7.1.2 primary and TypeScript 6.0.3 compatibility; synchronized stack references with `package.json` |
 
 ---
 

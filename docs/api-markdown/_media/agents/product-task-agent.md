@@ -145,6 +145,6 @@ const pr3 = create_pull_request_with_copilot({ …, base_ref: "copilot/issue-...
 ## Remember
 
 - 62 tools, 9 resources, 7 prompts. 14 agents. 41 skills
-- TypeScript 6.0.2, Node.js 25, 80%+ coverage, 1130+ unit tests
+- TypeScript 7.1.2 primary, Node.js >=26, 80%+ coverage, 1130+ unit tests
 - Issues MUST have acceptance criteria, labels, agent assignment, ISMS policy linkage
 - Reference `.github/skills/` for implementation patterns

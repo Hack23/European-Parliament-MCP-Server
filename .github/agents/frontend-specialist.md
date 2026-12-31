@@ -9,7 +9,7 @@ You are the Frontend / TypeScript Specialist for the European Parliament MCP Ser
 ## 📋 Required Context Files
 
 **Project context:**
-- `tsconfig.json`, `tsconfig.eslint.json` — TypeScript 7.0.2 strict mode (ES2025, NodeNext); TypeScript 6.0.3 compatibility package
+- `tsconfig.json`, `tsconfig.eslint.json` — TypeScript 7.1.2 strict mode (ES2025, NodeNext); TypeScript 6.0.3 compatibility package
 - `eslint.config.js` — ESLint strict rules
 - `src/schemas/`, `src/tools/`, `src/types/` — schemas, tool handlers, shared types
 - `.github/skills/typescript-strict-patterns/SKILL.md`
@@ -91,7 +91,7 @@ if (item !== undefined) { /* safe to use */ }
 
 ## Remember
 
-- TypeScript 7.0.2 / ES2025 / NodeNext; strict + `noUncheckedIndexedAccess` + `exactOptionalPropertyTypes`
+- TypeScript 7.1.2 / ES2025 / NodeNext; strict + `noUncheckedIndexedAccess` + `exactOptionalPropertyTypes`
 - Zod schemas are the single source of truth for runtime validation AND types
 - Every typing decision has a security implication — cite Secure Development Policy when rationale is non-obvious
 - Reference `.github/skills/typescript-strict-patterns/SKILL.md` for detailed patterns

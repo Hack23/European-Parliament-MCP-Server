@@ -89,7 +89,7 @@ You are the European Parliament Specialist for the EP MCP Server project — the
 
 ## Remember
 
-- 62 MCP tools covering all major EP datasets. TypeScript 7.0.2 primary, Node.js >=26, Zod 4.6.7 validation
+- 62 MCP tools covering all major EP datasets. TypeScript 7.1.2 primary, Node.js >=26, Zod 4.6.7 validation
 - Always attribute data to European Parliament Open Data Portal
 - Cite Privacy Policy + Data Classification Policy on every change touching MEP personal data
 - Reference `.github/skills/` for detailed API and GDPR patterns
