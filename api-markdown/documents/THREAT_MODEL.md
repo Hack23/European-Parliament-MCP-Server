@@ -1,4 +1,4 @@
-[**European Parliament MCP Server API v1.4.77**](../README.md)
+[**European Parliament MCP Server API v1.4.78**](../README.md)
 
 ***
 
@@ -218,8 +218,8 @@ mindmap
 
 | Property | Value |
 |----------|-------|
-| **Runtime** | Node.js 25+ (Current) |
-| **Language** | TypeScript 6.0.2 (strict mode) |
+| **Runtime** | Node.js >=26.0.0 |
+| **Language** | TypeScript 7.1.2 primary; TypeScript 6.0.3 compatibility (strict mode) |
 | **Transport** | stdio (local process) |
 | **Data Source** | European Parliament Open Data API |
 | **Distribution** | npm registry |

@@ -1,5 +1,5 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>End-of-Life-Strategy | European Parliament MCP Server API - v1.4.77</title><meta name="description" content="Documentation for European Parliament MCP Server API"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
-<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">European Parliament MCP Server API - v1.4.77</a>
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>End-of-Life-Strategy | European Parliament MCP Server API - v1.4.78</title><meta name="description" content="Documentation for European Parliament MCP Server API"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">European Parliament MCP Server API - v1.4.78</a>
 <div id="tsd-toolbar-links"><a href="https://hack23.github.io/European-Parliament-MCP-Server/">Documentation Portal</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server">GitHub Repository</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SECURITY_ARCHITECTURE.md">Security Architecture</a><a href="https://github.com/Hack23/ISMS-PUBLIC">ISMS Policies</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/CRA-ASSESSMENT.md">CRA Assessment</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/THREAT_MODEL.md">Threat Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/API_USAGE_GUIDE.md">API Usage Guide</a></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
 <div id="tsd-search-status" aria-live="polite" aria-atomic="true">
@@ -19,11 +19,11 @@
 </p>
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Owner-CEO-0A66C2?style=for-the-badge" alt="Owner"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Version-2.0-555?style=for-the-badge" alt="Version"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Version-3.5-555?style=for-the-badge" alt="Version"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Effective-2026--03--12-success?style=for-the-badge" alt="Effective Date"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Review-Annual-orange?style=for-the-badge" alt="Review Cycle"/></a>
 </p>
-<p><strong>📋 Document Owner:</strong> CEO | <strong>📄 Version:</strong> 3.2 | <strong>📅 Last Updated:</strong> 2026-05-05 (UTC)<br>
+<p><strong>📋 Document Owner:</strong> CEO | <strong>📄 Version:</strong> 3.5 | <strong>📅 Last Updated:</strong> 2026-12-31 (UTC)
 <strong>🔄 Review Cycle:</strong> Annual | <strong>⏰ Next Review:</strong> 2027-04-21<br>
 <strong>🏷️ Classification:</strong> Public (Open Source MCP Server)</p>
 <hr>
@@ -47,7 +47,7 @@
 <hr>
 <h2 id="🎯-eol-strategy-overview" class="tsd-anchor-link">🎯 EOL Strategy Overview<a href="#🎯-eol-strategy-overview" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <h3 id="📋-strategic-objective" class="tsd-anchor-link"><strong>📋 Strategic Objective</strong><a href="#📋-strategic-objective" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<p>The European Parliament MCP Server will maintain its current technology stack, utilizing modern TypeScript 7 RC / TypeScript 6 compatibility tooling with Node.js 26 and the MCP SDK, following Hack23 AB's <strong>&quot;Living on the Edge&quot;</strong> philosophy — maintaining latest stable releases with comprehensive automated testing and security validation.</p>
+<p>The European Parliament MCP Server will maintain its current technology stack, using Node.js <code>&gt;=26.0.0</code>, npm <code>&gt;=10.0.0</code>, TypeScript 7.1.2 as its primary compiler, and TypeScript 6.0.3 for compatibility. Dependency versions are tracked in <code>package.json</code> and maintained with comprehensive automated testing and security validation, following Hack23 AB's <strong>&quot;Living on the Edge&quot;</strong> philosophy.</p>
 <p>This strategy aligns with <a href="https://github.com/Hack23/ISMS-PUBLIC/blob/main/Vulnerability_Management.md" target="_blank" class="external">Hack23 AB's Vulnerability Management Policy</a>.</p>
 <h3 id="🏷️-business-impact-classification" class="tsd-anchor-link"><strong>🏷️ Business Impact Classification</strong><a href="#🏷️-business-impact-classification" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <table>
@@ -82,7 +82,7 @@
 </table>
 <hr>
 <h2 id="📦-current-technology-stack-analysis" class="tsd-anchor-link">📦 Current Technology Stack Analysis<a href="#📦-current-technology-stack-analysis" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2>
-<pre><code class="mermaid"><span class="hl-0">graph TB</span><br/><span class="hl-0">    subgraph &quot;🏗️ Core Runtime&quot;</span><br/><span class="hl-0">        NODE[Node.js 26.x Current]</span><br/><span class="hl-0">        TS[TypeScript 6.0.3]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;📦 Key Dependencies&quot;</span><br/><span class="hl-0">        MCP[&quot;@modelcontextprotocol/sdk&quot;]</span><br/><span class="hl-0">        ZOD[Zod 4.x]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;🧪 Testing&quot;</span><br/><span class="hl-0">        VIT[Vitest]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;🔧 Build &amp; Distribution&quot;</span><br/><span class="hl-0">        NPM[npm Registry]</span><br/><span class="hl-0">        GHA[GitHub Actions]</span><br/><span class="hl-0">        TSC[tsc Compiler]</span><br/><span class="hl-0">    end</span><br/><br/><span class="hl-0">    NODE --&gt; TS --&gt; MCP &amp; ZOD</span><br/><span class="hl-0">    TS --&gt; TSC --&gt; NPM</span><br/><span class="hl-0">    VIT --&gt; GHA</span>
+<pre><code class="mermaid"><span class="hl-0">graph TB</span><br/><span class="hl-0">    subgraph &quot;🏗️ Core Runtime&quot;</span><br/><span class="hl-0">        NODE[Node.js &gt;=26.0.0]</span><br/><span class="hl-0">        NPM[npm &gt;=10.0.0]</span><br/><span class="hl-0">        TS[TypeScript 7.1.2 primary]</span><br/><span class="hl-0">        TS6[TypeScript 6.0.3 compatibility]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;📦 Key Dependencies&quot;</span><br/><span class="hl-0">        MCP[&quot;@modelcontextprotocol/sdk 1.32.3&quot;]</span><br/><span class="hl-0">        ZOD[Zod 4.6.7]</span><br/><span class="hl-0">        UND[undici 8.14.1]</span><br/><span class="hl-0">        LRU[lru-cache 11.6.8]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;🧪 Testing&quot;</span><br/><span class="hl-0">        VIT[Vitest 5.1.2]</span><br/><span class="hl-0">    end</span><br/><span class="hl-0">    subgraph &quot;🔧 Build &amp; Distribution&quot;</span><br/><span class="hl-0">        GHA[GitHub Actions]</span><br/><span class="hl-0">        TSC[TypeScript 7.1.2 compiler]</span><br/><span class="hl-0">    end</span><br/><br/><span class="hl-0">    NODE --&gt; TS --&gt; MCP &amp; ZOD &amp; UND &amp; LRU</span><br/><span class="hl-0">    NODE --&gt; NPM</span><br/><span class="hl-0">    TS --&gt; TSC</span><br/><span class="hl-0">    VIT --&gt; GHA</span>
 </code><button type="button">Copy</button></pre>
 
 <hr>
@@ -100,10 +100,10 @@
 <tbody>
 <tr>
 <td><strong>Node.js</strong></td>
-<td>&gt;=26.0.0 (26.x Current)</td>
+<td>&gt;=26.0.0 (package engine requirement)</td>
 <td>April 2029</td>
 <td>🟢 Low</td>
-<td>Node.js 26 is the current stable release (released April 22, 2026). LTS promotion October 2026; 36-month runway.</td>
+<td>Node.js 26 is the current production baseline and entered LTS in October 2026; evaluate later releases through the CI strategy.</td>
 </tr>
 <tr>
 <td><strong>Node.js 27</strong></td>
@@ -113,39 +113,46 @@
 <td>New annual release model; every release becomes LTS. Nightly builds tested in CI.</td>
 </tr>
 <tr>
-<td><strong>TypeScript</strong></td>
-<td>6.0.3</td>
+<td><strong>TypeScript compiler</strong></td>
+<td>7.1.2 (<code>typescript-7</code> npm alias)</td>
 <td>Active</td>
 <td>🟢 Low</td>
-<td>Stay on 6.0.x until the next supported minor</td>
+<td>Primary compiler used by build and type-check scripts; follow supported releases.</td>
+</tr>
+<tr>
+<td><strong>TypeScript compatibility</strong></td>
+<td>6.0.3 (<code>typescript</code> package)</td>
+<td>Active</td>
+<td>🟢 Low</td>
+<td>Retained for tooling that requires the TypeScript 6 package/API.</td>
 </tr>
 <tr>
 <td><strong>MCP SDK</strong></td>
-<td>Latest</td>
+<td>1.32.3</td>
 <td>Active</td>
 <td>🟡 Medium</td>
-<td>Track protocol evolution</td>
+<td>Track protocol evolution and update the pinned package version.</td>
 </tr>
 <tr>
 <td><strong>Zod</strong></td>
-<td>^4.3.6 (4.x)</td>
+<td>4.6.7</td>
 <td>Active</td>
 <td>🟢 Low</td>
-<td>Follow semver updates</td>
+<td>Follow supported releases and update the pinned package version.</td>
 </tr>
 <tr>
 <td><strong>Vitest</strong></td>
-<td>Latest</td>
+<td>5.1.2</td>
 <td>Active</td>
 <td>🟢 Low</td>
-<td>Follow semver updates</td>
+<td>Follow supported releases and update the pinned package version.</td>
 </tr>
 <tr>
 <td><strong>npm</strong></td>
-<td>Registry</td>
-<td>Indefinite</td>
+<td>&gt;=10.0.0</td>
+<td>Active</td>
 <td>🟢 Low</td>
-<td>N/A</td>
+<td>Use a supported npm release meeting the package engine requirement.</td>
 </tr>
 <tr>
 <td><strong>GitHub Actions</strong></td>
@@ -164,8 +171,8 @@
 </tbody>
 </table>
 <blockquote>
-<p>✅ <strong>Node.js 26 is now the active production runtime.</strong> Node.js 25 (odd-numbered Current-only release) reached EOL on April 22, 2026 when Node.js 26 released. Migration completed.
-✅ <strong>TypeScript 6.0.3 is now the active compiler baseline.</strong> TypeScript 5.9.x is retained only as the previous stable line and is no longer part of the active toolchain.</p>
+<p>✅ <strong>Node.js 26 is the current production baseline.</strong> <code>package.json</code> declares Node.js <code>&gt;=26.0.0</code> and npm <code>&gt;=10.0.0</code>.
+✅ <strong>TypeScript 7.1.2 is the primary compiler.</strong> TypeScript 6.0.3 remains installed as the <code>typescript</code> package for compatibility; package versions are declared in <code>package.json</code>.</p>
 </blockquote>
 <h3 id="📅-key-dates" class="tsd-anchor-link"><strong>📅 Key Dates</strong><a href="#📅-key-dates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <table>
@@ -188,9 +195,9 @@
 <td><strong>COMPLETED — engines field and CI/CD updated</strong></td>
 </tr>
 <tr>
-<td>Node.js 26 LTS promotion</td>
-<td>October 2026</td>
-<td>Confirmed long-term support; 36-month runway confirmed</td>
+<td><strong>Node.js 26 LTS promotion</strong></td>
+<td><strong>October 2026</strong> ✅</td>
+<td><strong>COMPLETED — Continue monitoring upstream support</strong></td>
 </tr>
 <tr>
 <td>Node.js 26 maintenance</td>
@@ -378,13 +385,13 @@
 <h2 id="📋-nodejs-version-strategy" class="tsd-anchor-link">📋 Node.js Version Strategy<a href="#📋-nodejs-version-strategy" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <p>Following the <strong>&quot;Living on the Edge&quot;</strong> philosophy from <a href="https://github.com/Hack23/ISMS-PUBLIC/blob/main/Vulnerability_Management.md" target="_blank" class="external">Vulnerability Management Policy</a>:</p>
 <ol>
-<li><strong>Track Latest Current:</strong> Running Node.js 26.x (Current) in production — upgraded from Node.js 25 on April 22, 2026</li>
-<li><strong>LTS Track:</strong> Node.js 26 is the last even-numbered LTS; LTS promotion in October 2026 provides 36-month support runway</li>
+<li><strong>Track Supported Runtime:</strong> Maintain the <code>&gt;=26.0.0</code> production baseline declared in <code>package.json</code></li>
+<li><strong>LTS Track:</strong> Node.js 26 entered LTS in October 2026; monitor upstream lifecycle and evaluate subsequent releases</li>
 <li><strong>Alpha CI Integration:</strong> Add Node.js alpha releases to CI matrix as soon as the alpha channel opens (per Node.js project guidance for library authors)</li>
 <li><strong>Nightly CI Testing:</strong> Node.js 27 nightly builds tested in CI integration-tests matrix (<code>continue-on-error: true</code>)</li>
 <li><strong>Early Testing:</strong> Begin production evaluation during the Current phase (April–October)</li>
 <li><strong>Rapid Adoption:</strong> Migrate to new LTS within 1 month of LTS promotion (October)</li>
-<li><strong>CI Matrix:</strong> Test against current (26.x stable) and next (27-nightly, experimental)</li>
+<li><strong>CI Matrix:</strong> Test against the supported Node.js 26 line and the next experimental release when available</li>
 <li><strong>Automated Alerts:</strong> Dependabot monitors for Node.js security updates</li>
 </ol>
 <blockquote>
@@ -741,8 +748,8 @@
 </table>
 <hr>
 <h2 id="🔧-migration-procedures" class="tsd-anchor-link">🔧 Migration Procedures<a href="#🔧-migration-procedures" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2>
-<h3 id="nodejs-version-upgrade-current-model-nodejs-26" class="tsd-anchor-link"><strong>Node.js Version Upgrade (Current Model — Node.js 26)</strong><a href="#nodejs-version-upgrade-current-model-nodejs-26" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<p>Node.js 26 is the <strong>current production runtime</strong> (upgraded from Node.js 25 in May 2026). Node.js 26 is the last even-numbered release under the old model and will receive LTS promotion in October 2026. The upgrade procedure has been completed:</p>
+<h3 id="nodejs-version-upgrade-current-baseline-nodejs-26" class="tsd-anchor-link"><strong>Node.js Version Upgrade (Current Baseline — Node.js 26+)</strong><a href="#nodejs-version-upgrade-current-baseline-nodejs-26" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>The package declares Node.js <code>&gt;=26.0.0</code> as its minimum runtime. Node.js 26 entered LTS in October 2026; the completed Node.js 25-to-26 transition is recorded above. Future runtime changes should update the <code>engines</code> field, CI configuration, and this strategy together.</p>
 <pre><code><span class="hl-8">COMPLETED</span><span class="hl-0">: </span><span class="hl-7">Upgrade</span><span class="hl-0"> </span><span class="hl-7">to</span><span class="hl-0"> </span><span class="hl-7">Node</span><span class="hl-0">.</span><span class="hl-7">js</span><span class="hl-0"> </span><span class="hl-6">26</span><span class="hl-0"> (</span><span class="hl-7">May</span><span class="hl-0"> </span><span class="hl-6">2026</span><span class="hl-0">):</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">1</span><span class="hl-0">: </span><span class="hl-7">Updated</span><span class="hl-0"> </span><span class="hl-7">package</span><span class="hl-0">.</span><span class="hl-7">json</span><span class="hl-0"> </span><span class="hl-8">engines</span><span class="hl-0">: </span><span class="hl-3">&quot;node&quot;</span><span class="hl-0">: </span><span class="hl-3">&quot;&gt;=26.0.0&quot;</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">2</span><span class="hl-0">: </span><span class="hl-7">Updated</span><span class="hl-0"> </span><span class="hl-7">GitHub</span><span class="hl-0"> </span><span class="hl-7">Actions</span><span class="hl-0"> </span><span class="hl-8">workflows</span><span class="hl-0">: </span><span class="hl-7">node</span><span class="hl-0">-</span><span class="hl-8">version</span><span class="hl-0">: </span><span class="hl-3">&quot;26&quot;</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">3</span><span class="hl-0">: </span><span class="hl-7">Updated</span><span class="hl-0"> .</span><span class="hl-7">devcontainer</span><span class="hl-0">: </span><span class="hl-7">node</span><span class="hl-0"> </span><span class="hl-7">version</span><span class="hl-0"> </span><span class="hl-6">26</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">4</span><span class="hl-0">: </span><span class="hl-8">Ran</span><span class="hl-0">: </span><span class="hl-7">npm</span><span class="hl-0"> </span><span class="hl-1">ci</span><span class="hl-0"> (</span><span class="hl-7">rebuilt</span><span class="hl-0"> </span><span class="hl-7">native</span><span class="hl-0"> </span><span class="hl-7">modules</span><span class="hl-0"> </span><span class="hl-7">if</span><span class="hl-0"> </span><span class="hl-7">any</span><span class="hl-0">)</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">5</span><span class="hl-0">: </span><span class="hl-8">Ran</span><span class="hl-0">: </span><span class="hl-7">npm</span><span class="hl-0"> </span><span class="hl-1">test</span><span class="hl-0"> (</span><span class="hl-7">full</span><span class="hl-0"> </span><span class="hl-7">test</span><span class="hl-0"> </span><span class="hl-7">suite</span><span class="hl-0"> — </span><span class="hl-6">1130</span><span class="hl-0">+ </span><span class="hl-7">unit</span><span class="hl-0"> </span><span class="hl-7">tests</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-6">71</span><span class="hl-0"> </span><span class="hl-9">E2E</span><span class="hl-0"> </span><span class="hl-7">tests</span><span class="hl-0">)</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">6</span><span class="hl-0">: </span><span class="hl-8">Ran</span><span class="hl-0">: </span><span class="hl-7">npm</span><span class="hl-0"> </span><span class="hl-7">run</span><span class="hl-0"> </span><span class="hl-1">lint</span><span class="hl-0"> (</span><span class="hl-7">code</span><span class="hl-0"> </span><span class="hl-7">quality</span><span class="hl-0"> </span><span class="hl-7">check</span><span class="hl-0">)</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">7</span><span class="hl-0">: </span><span class="hl-8">Ran</span><span class="hl-0">: </span><span class="hl-7">npm</span><span class="hl-0"> </span><span class="hl-7">run</span><span class="hl-0"> </span><span class="hl-1">build</span><span class="hl-0"> (</span><span class="hl-7">TypeScript</span><span class="hl-0"> </span><span class="hl-7">compilation</span><span class="hl-0">)</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">8</span><span class="hl-0">: </span><span class="hl-7">Updated</span><span class="hl-0"> </span><span class="hl-7">all</span><span class="hl-0"> </span><span class="hl-1">documentation</span><span class="hl-0"> (</span><span class="hl-9">README</span><span class="hl-0">, </span><span class="hl-9">DEVELOPER_GUIDE</span><span class="hl-0">, </span><span class="hl-2">this</span><span class="hl-0"> </span><span class="hl-9">EOL</span><span class="hl-0"> </span><span class="hl-7">Strategy</span><span class="hl-0">)</span><br/><span class="hl-0">  ✅ </span><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">9</span><span class="hl-0">: </span><span class="hl-7">Added</span><span class="hl-0"> </span><span class="hl-7">Node</span><span class="hl-0">.</span><span class="hl-7">js</span><span class="hl-0"> </span><span class="hl-6">27</span><span class="hl-0"> </span><span class="hl-7">nightly</span><span class="hl-0"> </span><span class="hl-7">to</span><span class="hl-0"> </span><span class="hl-7">integration</span><span class="hl-0">-</span><span class="hl-7">tests</span><span class="hl-0"> </span><span class="hl-9">CI</span><span class="hl-0"> </span><span class="hl-7">matrix</span>
 </code><button>Copy</button></pre>
 
@@ -752,8 +759,8 @@
 </code><button>Copy</button></pre>
 
 <h3 id="typescript-version-upgrade" class="tsd-anchor-link"><strong>TypeScript Version Upgrade</strong><a href="#typescript-version-upgrade" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<p>The project has started the TypeScript 7 migration. The current configuration uses TypeScript 7 RC as the primary compiler via the <code>typescript-7</code> alias while keeping the <code>@typescript/typescript6</code> compatibility package available for tooling that still expects the TypeScript 6 API and the <code>tsc6</code> executable.</p>
-<pre><code><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">1</span><span class="hl-0">: </span><span class="hl-7">Keep</span><span class="hl-0"> </span><span class="hl-7">TypeScript</span><span class="hl-0"> </span><span class="hl-6">7</span><span class="hl-0"> </span><span class="hl-9">RC</span><span class="hl-0"> </span><span class="hl-11">as</span><span class="hl-0"> </span><span class="hl-10">the</span><span class="hl-0"> </span><span class="hl-10">primary</span><span class="hl-0"> </span><span class="hl-10">compiler</span><span class="hl-0"> </span><span class="hl-10">for</span><span class="hl-0"> </span><span class="hl-10">builds</span><span class="hl-0"> </span><span class="hl-10">and</span><span class="hl-0"> </span><span class="hl-10">type</span><span class="hl-0">-</span><span class="hl-7">checking</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">2</span><span class="hl-0">: </span><span class="hl-7">Maintain</span><span class="hl-0"> </span><span class="hl-7">the</span><span class="hl-0"> </span><span class="hl-7">TypeScript</span><span class="hl-0"> </span><span class="hl-6">6</span><span class="hl-0"> </span><span class="hl-7">compatibility</span><span class="hl-0"> </span><span class="hl-11">package</span><span class="hl-0"> </span><span class="hl-7">for</span><span class="hl-0"> </span><span class="hl-7">existing</span><span class="hl-0"> </span><span class="hl-7">tooling</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-3">`tsc6`</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">3</span><span class="hl-0">: </span><span class="hl-7">Review</span><span class="hl-0"> </span><span class="hl-7">tsconfig</span><span class="hl-0">.</span><span class="hl-7">json</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-7">compiler</span><span class="hl-0"> </span><span class="hl-7">options</span><span class="hl-0"> </span><span class="hl-7">for</span><span class="hl-0"> </span><span class="hl-7">TypeScript</span><span class="hl-0"> </span><span class="hl-6">7</span><span class="hl-0"> </span><span class="hl-7">compatibility</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">4</span><span class="hl-0">: </span><span class="hl-7">Fix</span><span class="hl-0"> </span><span class="hl-7">any</span><span class="hl-0"> </span><span class="hl-2">new</span><span class="hl-0"> </span><span class="hl-7">type</span><span class="hl-0"> </span><span class="hl-7">errors</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-7">update</span><span class="hl-0"> </span><span class="hl-9">CI</span><span class="hl-0"> </span><span class="hl-7">scripts</span><span class="hl-0"> </span><span class="hl-7">if</span><span class="hl-0"> </span><span class="hl-7">required</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">5</span><span class="hl-0">: </span><span class="hl-7">Run</span><span class="hl-0"> </span><span class="hl-7">full</span><span class="hl-0"> </span><span class="hl-7">test</span><span class="hl-0"> </span><span class="hl-7">suite</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-7">publish</span><span class="hl-0"> </span><span class="hl-7">the</span><span class="hl-0"> </span><span class="hl-7">migration</span><span class="hl-0">-</span><span class="hl-7">ready</span><span class="hl-0"> </span><span class="hl-7">release</span>
+<p>The current compiler is TypeScript 7.1.2, installed through the <code>typescript-7</code> npm alias and used by the build and type-check scripts. TypeScript 6.0.3 remains installed as the <code>typescript</code> package for tooling that still requires the TypeScript 6 package/API.</p>
+<pre><code><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">1</span><span class="hl-0">: </span><span class="hl-7">Update</span><span class="hl-0"> </span><span class="hl-7">the</span><span class="hl-0"> </span><span class="hl-7">pinned</span><span class="hl-0"> </span><span class="hl-7">compiler</span><span class="hl-0"> </span><span class="hl-7">alias</span><span class="hl-0">/</span><span class="hl-7">version</span><span class="hl-0"> </span><span class="hl-2">in</span><span class="hl-0"> </span><span class="hl-7">package</span><span class="hl-0">.</span><span class="hl-7">json</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">2</span><span class="hl-0">: </span><span class="hl-7">Review</span><span class="hl-0"> </span><span class="hl-7">tsconfig</span><span class="hl-0">.</span><span class="hl-7">json</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-7">compiler</span><span class="hl-0"> </span><span class="hl-7">options</span><span class="hl-0"> </span><span class="hl-7">for</span><span class="hl-0"> </span><span class="hl-7">compatibility</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">3</span><span class="hl-0">: </span><span class="hl-7">Run</span><span class="hl-0"> </span><span class="hl-7">build</span><span class="hl-0">, </span><span class="hl-7">type</span><span class="hl-0">-</span><span class="hl-7">check</span><span class="hl-0">, </span><span class="hl-7">lint</span><span class="hl-0">, </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-7">the</span><span class="hl-0"> </span><span class="hl-7">full</span><span class="hl-0"> </span><span class="hl-7">test</span><span class="hl-0"> </span><span class="hl-7">suite</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">4</span><span class="hl-0">: </span><span class="hl-7">Update</span><span class="hl-0"> </span><span class="hl-2">this</span><span class="hl-0"> </span><span class="hl-7">strategy</span><span class="hl-0"> </span><span class="hl-7">and</span><span class="hl-0"> </span><span class="hl-9">README</span><span class="hl-0">.</span><span class="hl-7">md</span><span class="hl-0"> </span><span class="hl-7">to</span><span class="hl-0"> </span><span class="hl-7">match</span><span class="hl-0"> </span><span class="hl-7">package</span><span class="hl-0">.</span><span class="hl-7">json</span><br/><span class="hl-7">Step</span><span class="hl-0"> </span><span class="hl-6">5</span><span class="hl-0">: </span><span class="hl-7">Publish</span><span class="hl-0"> </span><span class="hl-7">the</span><span class="hl-0"> </span><span class="hl-7">validated</span><span class="hl-0"> </span><span class="hl-7">release</span>
 </code><button>Copy</button></pre>
 
 <h3 id="mcp-sdk-upgrade" class="tsd-anchor-link"><strong>MCP SDK Upgrade</strong><a href="#mcp-sdk-upgrade" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
@@ -940,6 +947,18 @@
 <td>CEO</td>
 <td><strong>Ubuntu 26.04 runner migration COMPLETED:</strong> All 14 GitHub Actions workflows updated from <code>ubuntu-latest</code> to <code>ubuntu-26.04</code>; added GitHub-hosted runner row to Technology Lifecycle Matrix; updated <a href="http://WORKFLOWS.md" target="_blank" class="external">WORKFLOWS.md</a> SLSA table</td>
 </tr>
+<tr>
+<td>3.4</td>
+<td>2026-12-31</td>
+<td>CEO</td>
+<td>Refreshed the documented stack from <code>package.json</code>: Node.js/npm requirements, TypeScript 7 primary compiler and TypeScript 6 compatibility version, and pinned MCP SDK, Zod, and Vitest versions; marked Node.js 26 LTS promotion complete</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td>2026-12-31</td>
+<td>CEO</td>
+<td>Updated TypeScript compiler dependencies to TypeScript 7.1.2 primary and TypeScript 6.0.3 compatibility; synchronized stack references with <code>package.json</code></td>
+</tr>
 </tbody>
 </table>
 <hr>
@@ -995,7 +1014,7 @@
 <li><a href="#📋-version-strategy"><span>📋 <wbr/>Version <wbr/>Strategy</span></a></li>
 <li><a href="#⚠️-deprecation-process"><span>⚠️ <wbr/>Deprecation <wbr/>Process</span></a></li></ul><a href="#🚨-eol-trigger-criteria"><span>🚨 <wbr/>EOL <wbr/>Trigger <wbr/>Criteria</span></a><a href="#🔧-migration-procedures"><span>🔧 <wbr/>Migration <wbr/>Procedures</span></a>
 <ul>
-<li><a href="#nodejs-version-upgrade-current-model-nodejs-26"><span>Node.js <wbr/>Version <wbr/>Upgrade (<wbr/>Current <wbr/>Model — <wbr/>Node.js 26)</span></a></li>
+<li><a href="#nodejs-version-upgrade-current-baseline-nodejs-26"><span>Node.js <wbr/>Version <wbr/>Upgrade (<wbr/>Current <wbr/>Baseline — <wbr/>Node.js 26+)</span></a></li>
 <li><a href="#nodejs-version-upgrade-new-annual-release-model-nodejs-27"><span>Node.js <wbr/>Version <wbr/>Upgrade (<wbr/>New <wbr/>Annual <wbr/>Release <wbr/>Model — <wbr/>Node.js 27+)</span></a></li>
 <li><a href="#typescript-version-upgrade"><span>Type<wbr/>Script <wbr/>Version <wbr/>Upgrade</span></a></li>
 <li><a href="#mcp-sdk-upgrade"><span>MCP <wbr/>SDK <wbr/>Upgrade</span></a></li></ul><a href="#📊-archive-preservation"><span>📊 <wbr/>Archive &amp; <wbr/>Preservation</span></a>
@@ -1004,7 +1023,7 @@
 <li><a href="#🔒-gdpr-compliance"><span>🔒 <wbr/>GDPR <wbr/>Compliance</span></a></li></ul><a href="#🔗-policy-alignment"><span>🔗 <wbr/>Policy <wbr/>Alignment</span></a><a href="#📚-related-documents"><span>📚 <wbr/>Related <wbr/>Documents</span></a><a href="#📝-revision-history"><span>📝 <wbr/>Revision <wbr/>History</span></a></div></details></div>
 <div class="site-menu">
 <nav id="tsd-sidebar-links" class="tsd-navigation"><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/ARCHITECTURE.md">Architecture</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DATA_MODEL.md">Data Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DEVELOPER_GUIDE.md">Developer Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DEPLOYMENT_GUIDE.md">Deployment Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/PERFORMANCE_GUIDE.md">Performance Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SWOT.md">SWOT Analysis</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/End-of-Life-Strategy.md">End-of-Life Strategy</a><a href="https://hack23.github.io/European-Parliament-MCP-Server/" class="tsd-nav-link">Documentation Portal</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server" class="tsd-nav-link">GitHub Repository</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SECURITY_ARCHITECTURE.md" class="tsd-nav-link">Security Architecture</a><a href="https://github.com/Hack23/ISMS-PUBLIC" class="tsd-nav-link">ISMS Policies</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/CRA-ASSESSMENT.md" class="tsd-nav-link">CRA Assessment</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/THREAT_MODEL.md" class="tsd-nav-link">Threat Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/API_USAGE_GUIDE.md" class="tsd-nav-link">API Usage Guide</a></nav>
-<nav class="tsd-navigation"><a href="../modules.html">European Parliament MCP Server API - v1.4.77</a>
+<nav class="tsd-navigation"><a href="../modules.html">European Parliament MCP Server API - v1.4.78</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
 <li>Loading...</li></ul></nav></div></div></div><footer>
 <p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>

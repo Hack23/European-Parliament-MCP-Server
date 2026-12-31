@@ -1,5 +1,5 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>ARCHITECTURE | European Parliament MCP Server API - v1.4.77</title><meta name="description" content="Documentation for European Parliament MCP Server API"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
-<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">European Parliament MCP Server API - v1.4.77</a>
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>ARCHITECTURE | European Parliament MCP Server API - v1.4.78</title><meta name="description" content="Documentation for European Parliament MCP Server API"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">European Parliament MCP Server API - v1.4.78</a>
 <div id="tsd-toolbar-links"><a href="https://hack23.github.io/European-Parliament-MCP-Server/">Documentation Portal</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server">GitHub Repository</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SECURITY_ARCHITECTURE.md">Security Architecture</a><a href="https://github.com/Hack23/ISMS-PUBLIC">ISMS Policies</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/CRA-ASSESSMENT.md">CRA Assessment</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/THREAT_MODEL.md">Threat Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/API_USAGE_GUIDE.md">API Usage Guide</a></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
 <div id="tsd-search-status" aria-live="polite" aria-atomic="true">
@@ -145,7 +145,7 @@
 </tr>
 <tr>
 <td><strong>Runtime</strong></td>
-<td>Node.js 26+ / TypeScript 6.0.3</td>
+<td>Node.js &gt;=26.0.0 / TypeScript 7.1.2 (TypeScript 6.0.3 compatibility)</td>
 </tr>
 <tr>
 <td><strong>Security</strong></td>
@@ -753,68 +753,74 @@
 <tr>
 <td><strong>Runtime</strong></td>
 <td>Node.js</td>
-<td>26+</td>
-<td>Server runtime</td>
+<td>&gt;=26.0.0</td>
+<td>Minimum server runtime</td>
 </tr>
 <tr>
-<td><strong>Language</strong></td>
+<td><strong>Package manager</strong></td>
+<td>npm</td>
+<td>&gt;=10.0.0</td>
+<td>Package installation and scripts</td>
+</tr>
+<tr>
+<td><strong>Compiler</strong></td>
+<td>TypeScript</td>
+<td>7.1.2</td>
+<td>Primary compiler via the <code>typescript-7</code> npm alias</td>
+</tr>
+<tr>
+<td><strong>Compatibility compiler</strong></td>
 <td>TypeScript</td>
 <td>6.0.3</td>
-<td>Type-safe implementation</td>
+<td>Compatibility package</td>
 </tr>
 <tr>
 <td><strong>MCP SDK</strong></td>
 <td>@modelcontextprotocol/sdk</td>
-<td>1.29.0</td>
+<td>1.32.3</td>
 <td>MCP protocol implementation</td>
 </tr>
 <tr>
 <td><strong>Validation</strong></td>
 <td>Zod</td>
-<td>4.4.3</td>
+<td>4.6.7</td>
 <td>Runtime schema validation and branded types</td>
 </tr>
 <tr>
 <td><strong>HTTP Client</strong></td>
 <td>undici</td>
-<td>8.2.0</td>
+<td>8.14.1</td>
 <td>Fast HTTP/1.1 client for EP API requests</td>
 </tr>
 <tr>
 <td><strong>Caching</strong></td>
 <td>lru-cache</td>
-<td>11.3.6</td>
+<td>11.6.8</td>
 <td>LRU cache (500 entries, 15-min TTL)</td>
 </tr>
 <tr>
 <td><strong>Testing</strong></td>
 <td>Vitest</td>
-<td>latest</td>
+<td>5.1.2</td>
 <td>Unit and integration testing</td>
 </tr>
 <tr>
 <td><strong>Linting</strong></td>
 <td>ESLint</td>
-<td>10.3.0</td>
+<td>10.17.0</td>
 <td>Code quality enforcement</td>
 </tr>
 <tr>
 <td><strong>Unused Detection</strong></td>
 <td>Knip</td>
-<td>latest</td>
+<td>6.59.0</td>
 <td>Dead code detection</td>
 </tr>
 <tr>
 <td><strong>Build</strong></td>
 <td>tsc</td>
-<td>6.0.3</td>
+<td>7.1.2</td>
 <td>TypeScript compilation</td>
-</tr>
-<tr>
-<td><strong>Package Manager</strong></td>
-<td>npm</td>
-<td>10.x</td>
-<td>Dependency management</td>
 </tr>
 </tbody>
 </table>
@@ -1201,7 +1207,7 @@ that omit it observe identical behaviour to the prior cooperative
 <li><a href="#adr-007-graph-algorithms-for"><span>ADR-<wbr/>007: <wbr/>Graph <wbr/>Algorithms for </span></a></li></ul><a href="#🔒-security-architecture-summary"><span>🔒 <wbr/>Security <wbr/>Architecture <wbr/>Summary</span></a><a href="#⏱️-lifecycle-statistics-cache-warmup"><span>⏱️ <wbr/>Lifecycle-<wbr/>Statistics <wbr/>Cache <wbr/>Warmup</span></a><a href="#✅-isms-compliance-mapping"><span>✅ <wbr/>ISMS <wbr/>Compliance <wbr/>Mapping</span></a><a href="#🛑-cancellation-contract-client-layer"><span>🛑 <wbr/>Cancellation <wbr/>Contract (<wbr/>Client <wbr/>Layer)</span></a></div></details></div>
 <div class="site-menu">
 <nav id="tsd-sidebar-links" class="tsd-navigation"><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/ARCHITECTURE.md">Architecture</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DATA_MODEL.md">Data Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DEVELOPER_GUIDE.md">Developer Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/DEPLOYMENT_GUIDE.md">Deployment Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/PERFORMANCE_GUIDE.md">Performance Guide</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SWOT.md">SWOT Analysis</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/End-of-Life-Strategy.md">End-of-Life Strategy</a><a href="https://hack23.github.io/European-Parliament-MCP-Server/" class="tsd-nav-link">Documentation Portal</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server" class="tsd-nav-link">GitHub Repository</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/SECURITY_ARCHITECTURE.md" class="tsd-nav-link">Security Architecture</a><a href="https://github.com/Hack23/ISMS-PUBLIC" class="tsd-nav-link">ISMS Policies</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/CRA-ASSESSMENT.md" class="tsd-nav-link">CRA Assessment</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/THREAT_MODEL.md" class="tsd-nav-link">Threat Model</a><a href="https://github.com/Hack23/European-Parliament-MCP-Server/blob/main/API_USAGE_GUIDE.md" class="tsd-nav-link">API Usage Guide</a></nav>
-<nav class="tsd-navigation"><a href="../modules.html">European Parliament MCP Server API - v1.4.77</a>
+<nav class="tsd-navigation"><a href="../modules.html">European Parliament MCP Server API - v1.4.78</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
 <li>Loading...</li></ul></nav></div></div></div><footer>
 <p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
